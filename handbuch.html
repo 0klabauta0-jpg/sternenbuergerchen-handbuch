@@ -188,7 +188,7 @@ details.woche .w-inhalt ul{margin:0 0 6px}
   <h1>Ein kleiner Trupp.<br>Ein ganzes Sternensystem.</h1>
   <p class="lead">Sternenbürgerchen ist ein Echtzeit-Taktikspiel, in dem du als <strong>Commander</strong> eine kleine Söldner- und Pioniertruppe im System Börner führst. Du baust eine Mondbasis auf, rüstest deine Leute aus, fliegst sie mit eigenen Schiffen zu Aufträgen und bringst sie samt Beute wieder nach Hause.</p>
   <p class="lead">Dabei <strong>wächst alles mit</strong>: Aus zwei Leuten und einem Schiff wird eine Truppe mit mehreren Trupps, einer Flotte und einer ausgebauten Basis. Mit der Truppe werden auch die Aufträge größer.</p>
-  <p class="lead">Und das System Börner <strong>lebt</strong>: Du bist nicht allein da draußen. Verwaltung, Bauern, Templer und zwielichtige Labore vergeben Aufträge und merken sich, für wen du arbeitest. Rebellen, Plünderer und feindliche Schiffe stellen sich dir in den Weg. Treibstoff, Schulden, Märkte und die Zeit laufen weiter, ob du hinsiehst oder nicht. Du musst mit den Gegebenheiten klarkommen und dir deinen Platz erarbeiten.</p>
+  <p class="lead">Und das System Börner <strong>lebt</strong>: Du bist nicht allein da draußen. Verwaltung, Bauern, Templer und zwielichtige Labore vergeben Aufträge und merken sich, für wen du arbeitest. Rebellen, Plünderer und Piraten stellen sich dir in den Weg. Treibstoff, Schulden, Märkte und die Zeit laufen weiter, ob du hinsiehst oder nicht. Du musst mit den Gegebenheiten klarkommen und dir deinen Platz erarbeiten.</p>
   <figure class="shot" data-shot="ueberblick_heimatbasis" data-datei="ueberblick_heimatbasis.jpg" data-motiv="Heimatbasis Heimathafen zum Kampagnenstart: Wohnmodul, Werkhalle, Landepad mit dem Pallasch, linke Leiste und Leute in der Basis" data-weg="Neue Kampagne starten, Leiste „Basis“ öffnen, Kamera so drehen, dass beide Pads und beide Gebäude sichtbar sind"></figure>
   <h3>Der Kreislauf</h3>
   <ol class="steps">
@@ -227,11 +227,11 @@ details.woche .w-inhalt ul{margin:0 0 6px}
   <p>Die Truppe wächst nicht im leeren Raum. Sie bewegt sich zwischen Mächten, Gegnern und Gegebenheiten, die ihre eigenen Regeln haben.</p>
   <div class="cards">
     <div class="card"><h4>Auftraggeber und Ruf</h4><p>Vier Fraktionen vergeben Aufträge: Verwaltung, Müllers Hof, Templer und das Shady Lab, dazu „Fragwürdige Geschäftsleute“. Jeder Auftrag verschiebt deinen Ruf, oft bei zwei Seiten gegenläufig. Manche Aufträge bekommst du nur mit genug Ruf.</p></div>
-    <div class="card"><h4>Gegner</h4><p>Rebellen halten Windbruch und haben ein Kopfgeld auf sich. Plünderer überfallen Müllers Farm und das Wrack am Krater. Im Orbit lauert ein feindlicher Pallasch. Flugabwehr (Hagel, Donnerkeil) sichert feindliches Gebiet gegen deine Landungen.</p></div>
+    <div class="card"><h4>Gegner</h4><p>Rebellen halten Windbruch und haben ein Kopfgeld auf sich. Plünderer überfallen Müllers Farm und das Wrack am Krater. Im Orbit lauert ein feindlicher Pallasch. Nach Auftrag 5 können <a href="#piraten-reise">Piraten deine Quantumsprünge abfangen</a>. Flugabwehr (Hagel, Donnerkeil) sichert feindliches Gebiet gegen deine Landungen.</p></div>
     <div class="card"><h4>Die Welt läuft weiter</h4><p>Angebote kommen und gehen mit deinen Heimlandungen. Märkte füllen sich wieder auf. Zinsen laufen weiter, Verwundungen heilen in Echtzeit, Einheiten außerhalb der Sicht werden weiter simuliert.</p></div>
     <div class="card"><h4>Gegebenheiten</h4><p>Treibstoff reicht nicht überall hin, Tanken und Reparieren gibt es nur an bestimmten Orten, Händler nicht überall. Unerkundetes bleibt im Dunkeln. Wer pleite ist, hebt nicht mehr ab.</p></div>
   </div>
-  <div class="offen"><b>NOCH NICHT DRIN</b>Piraten als eigene Macht, konkurrierende Söldnertruppen, Fraktionen, die selbst handeln oder Gebiete verschieben, und Folgen des Rufs über die Freischaltung von Aufträgen hinaus (z. B. Preise, Feindschaft). Das ist die Richtung, in die die Welt wachsen soll, aber heute nicht spielbar.</div>
+  <div class="offen"><b>NOCH NICHT DRIN</b>Piraten gibt es als Gegner (Abfang auf der Reise), aber nicht als eigene Macht mit Ruf, Revieren oder Verhandlungen. Das <a href="#weltraumeinsaetze">Piratennest an der Wrackstation</a> ist gebaut, aber noch nicht über das Menü erreichbar. Ebenfalls offen: konkurrierende Söldnertruppen, Fraktionen, die selbst handeln oder Gebiete verschieben, und Folgen des Rufs über die Freischaltung von Aufträgen hinaus (z. B. Preise, Feindschaft). Das ist die Richtung, in die die Welt wachsen soll, aber heute nicht spielbar.</div>
   <p class="src">Quellen: data/singleplayer/side_jobs.json, jobs.json, standing_orders.json, commodity_market.json, docs/dev/side_jobs_n1_design.md, campaign_bankruptcy_rules.gd</p>
   <figure class="shot" data-shot="wachstum_start_gegen_spaet" data-motiv="Zwei Basisaufnahmen nebeneinander: Kampagnenstart (2 Personen, 1 Pallasch, 1 Pad) und Gefecht-Start „Spät“ (30 Personen, volle Pads)" data-weg="Neue Kampagne → Basis aufnehmen; Hauptmenü → Gefecht → Spät → Basis aufnehmen; zusammensetzen"></figure>
   <h3>Feste Grundregeln</h3>
@@ -250,7 +250,7 @@ details.woche .w-inhalt ul{margin:0 0 6px}
   <h2>Was heute spielbar ist</h2>
   <dl class="dir">
     <dt>Wachstum</dt><dd>Die Truppe wächst von 2 Personen und einem Schiff auf mehrere Trupps und eine kleine Flotte; Basis und Aufträge wachsen mit (siehe „Die Truppe wächst“ in Kapitel 1).</dd>
-    <dt>Lebende Welt</dt><dd>Fraktionen mit Ruf, gegenläufige Interessen, Rebellen, Plünderer, feindliche Schiffe, Märkte und Angebote, die sich mit der Zeit ändern.</dd>
+    <dt>Lebende Welt</dt><dd>Fraktionen mit Ruf, gegenläufige Interessen, Rebellen, Plünderer, Piraten-Abfänge, Märkte und Angebote, die sich mit der Zeit ändern.</dd>
     <dt>Kampagne</dt><dd>Geführter Einstieg in 7 Stufen, 6 Hauptaufträge, 4 wiederholbare Nebenaufträge, 3 freiwillige Lernaufträge (Handel, Mining, Bergung), Fracht- und Kopfgeld-Daueraufträge, 10 Orte, Ruf bei vier Fraktionen.</dd>
     <dt>Heimatbasis</dt><dd>Begehbar, mit Betten, automatischer Ruhe, Bauen, Werkstatt (Fertigen und Entwickeln), Lager, Datenterminal, Flugdeck und Tankservice.</dd>
     <dt>Personal</dt><dd>Personen mit 10 Kernwerten, Verhaltenswerten, Traits, Persönlichkeiten, Eignungsabzeichen, Erfahrung und Moral.</dd>
@@ -262,7 +262,7 @@ details.woche .w-inhalt ul{margin:0 0 6px}
     <dt>Gefecht</dt><dd>5 Karten mit Zeitlimit, vorbereitete Starts (Früh/Mittel/Spät) oder Punktebudget.</dd>
     <dt>Editor</dt><dd>Karteneditor für Gelände, Höhe, Objekte, Gebäude, Marker, Patrouillen und Szenarien, mit Probespiel.</dd>
   </dl>
-  <div class="offen"><b>NOCH NICHT DRIN / GESPERRT</b>FOB (vorgeschobene Basis) ist im Einzelspieler gesperrt. „Gegen Computer“ im freien Spiel ist deaktiviert. Liegende Kameraden können noch nicht getragen werden. Der Turmschütze hat einen Sitz, schießt aber noch nicht. Kein Speichern während der Reise. Fahrzeuge, Idris-Hangar und mobile FOB sind vorgemerkt, aber nicht bedienbar. Die neue Sternkarte „Blankenstein“ mit Trümmergürtel, Wrackstation und zwei Raumaufträgen ist gebaut, hat aber noch keinen Menüeintrag (siehe <a href="#rueckblick">Rückblick</a>). Balancewerte sind durchgehend vorläufig.</div>
+  <div class="offen"><b>NOCH NICHT DRIN / GESPERRT</b>FOB (vorgeschobene Basis) ist im Einzelspieler gesperrt. „Gegen Computer“ im freien Spiel ist deaktiviert. Liegende Kameraden können noch nicht getragen werden. Der Turmschütze hat einen Sitz, schießt aber noch nicht. Kein Speichern während der Reise. Fahrzeuge, Idris-Hangar und mobile FOB sind vorgemerkt, aber nicht bedienbar. Die neue Sternkarte „Blankenstein“ mit Trümmergürtel, Wrackstation und drei Raumaufträgen ist gebaut, hat aber noch keinen Menüeintrag (siehe <a href="#weltraumeinsaetze">Weltraumeinsätze</a>). Balancewerte sind durchgehend vorläufig.</div>
   <figure class="shot" data-shot="ueberblick_einsatz" data-datei="ueberblick_einsatz.jpg" data-motiv="Einsatzkarte im Gefecht (GM01): Weglinie des Trupps, Einsatzziel oben, Schiffskarte rechts, Befehlsfeld unten" data-weg="Kampagne, Auftrag 1 (Aschental): nach der Landung Trupp wählen und einen Bewegungsbefehl setzen, Aufnahme kurz vor GO"></figure>
 </section>
 
@@ -330,7 +330,7 @@ details.woche .w-inhalt ul{margin:0 0 6px}
   </details>
 
   <details class="woche">
-    <summary><span class="w-titel">Zweite Woche</span><span class="w-zeit">30. NOVEMBER BIS 7. DEZEMBER · RUND 1.040 COMMITS</span><span class="w-kurz">Neue Oberfläche, Pause, Führung durch die ersten Aufträge, Speichern im Einsatz, Polisa neu gebaut, Lernaufträge, Weltraum-Einsätze als Vorbereitung.</span></summary>
+    <summary><span class="w-titel">Zweite Woche</span><span class="w-zeit">30. NOVEMBER BIS 7. DEZEMBER · RUND 1.040 COMMITS</span><span class="w-kurz">Neue Oberfläche, Pause, Führung durch die ersten Aufträge, Speichern im Einsatz, Polisa neu gebaut, Lernaufträge, Piraten auf der Reise, Weltraum-Einsätze als Vorbereitung.</span></summary>
     <div class="w-inhalt">
       <h4>Oberfläche</h4>
       <ul>
@@ -370,18 +370,20 @@ details.woche .w-inhalt ul{margin:0 0 6px}
         <li><strong>Fester Maßstab:</strong> Figuren, Requisiten, Gebäude und Landedecks sind auf das Spielhex kalibriert; Modellgrößen stehen zentral in Metern. Der Stilguide liegt im Projektstamm (<code>STILGUIDE.md</code>).</li>
         <li><strong>Feldkarten:</strong> Tafelberge, Plateaus und Rampen auf fünf Karten. Relaisgrat wächst auf 512×256 Felder mit Wrackfeldern und zwei Landestellen in Flak-Reichweite. Klippenbunker auf Windbruch.</li>
         <li><strong>Landschaft ist Standard</strong> und in den Einstellungen abschaltbar. Der Nebel liegt als Fläche auf dem Gelände statt als Platten.</li>
-        <li><strong>Sternkarte:</strong> Welten und Karten statt einzelner Orte (Baum Körper, Karte, Ort), Schiffsband unten, Warp-Übergang, Gefechtsfenster als kompakter Hinweis.</li>
+        <li><strong>Sternkarte:</strong> Welten und Karten statt einzelner Orte (Baum Körper, Karte, Ort), Schiffsband unten, Warp-Übergang.</li>
+        <li><strong>Raumgefechte:</strong> Das Gefechtsfenster ist ein kompakter Hinweis mit Stahlrand rechts unten; die Schiffsgruppen-Leiste zeigt nur eigene Schiffe mit lesbaren Namen und Zuständen.</li>
+        <li><strong>Piraten auf der Reise:</strong> Quantumsprünge können nach Auftrag 5 abgefangen werden (<a href="#piraten-reise">Kapitel 17</a>).</li>
         <li><strong>Figuren:</strong> saubere Posen, Bodenkontakt und Waffengriff; der Laufweg ist glatt statt im Zickzack.</li>
         <li><strong>Ton:</strong> Waffen- und Werkzeugklänge, neuer Bedienklick, Schiffs-Repeater.</li>
       </ul>
       <h4>Weltraum-Einsätze <span class="marke vor">noch ohne Menüeintrag</span></h4>
       <ul>
         <li><strong>Neue Sternkarte „Blankenstein“:</strong> zusätzliche Planeten (Blankenstein, Dyros, Tarin, Vada) und ein Trümmergürtel, mit eigenem, getrenntem Spielstand.</li>
-        <li><strong>Trümmergürtel:</strong> Asteroiden als Streufeld mit Gassen. Ein Aufprall kostet Rumpf, bei voller Fahrt das Schiff; Brocken verdecken Radar und Schusspfad.</li>
-        <li><strong>Wrackstation:</strong> zweite, kleinere Raumstation als Karte mit Andocktor.</li>
+        <li><strong>Trümmergürtel:</strong> Asteroiden als Streufeld mit Gassen; der Autopilot folgt den Gassen. Ein Aufprall kostet Rumpf, bei voller Fahrt das Schiff; Brocken verdecken Radar und Schusspfad.</li>
+        <li><strong>Wrackstation:</strong> zweite, kleinere Raumstation als Karte mit Andocktor, Ring auf der Stationsachse und treibendem Wrackteil.</li>
         <li><strong>Raumbegegnungen</strong> kommen aus Stufendaten; Piraten treten als Verband mit eigener Lackierung auf.</li>
-        <li><strong>Zwei Aufträge:</strong> „Funkstille im Trümmergürtel“ (150 Cr) und „Die Station, die keiner mehr will“ (350 Cr): Piraten am Tor schlagen, andocken, Station räumen, Beute bergen.</li>
-        <li><strong>Stand:</strong> gebaut und einzeln geprüft, aber die neue Sternkarte hat noch keinen Menüeintrag. In der normalen Kampagne werden beide Aufträge nicht angeboten. <span class="marke rot">offen</span> Im Ablaufprüfer zum ersten Auftrag ist ein Punkt rot, die Ursache ist nicht geklärt.</li>
+        <li><strong>Drei Aufträge:</strong> „Funkstille im Trümmergürtel“ (150 Cr), „Die Station, die keiner mehr will“ (350 Cr) und das wiederholbare „Piratennest“ mit Stufenwahl (150 / 350 / 800 Cr) samt Barrikaden. Die Station verändert sich mit deinen Erfolgen.</li>
+        <li><strong>Stand:</strong> gebaut und strukturell geprüft, aber die neue Sternkarte hat noch keinen Menüeintrag. <span class="marke rot">offen</span> Siehe <a href="#weltraum-maengel">bekannte Mängel</a>.</li>
       </ul>
       <h4>Technik</h4>
       <ul>
@@ -394,7 +396,7 @@ details.woche .w-inhalt ul{margin:0 0 6px}
       </ul>
     </div>
   </details>
-  <p class="src">Quellen: git log main (23.11. bis 07.12.2026), docs/IMPLEMENTATION_STATUS.md, docs/tasks/WELTRAUM_P5_W1_W2_2026_12_06.md, TASTENBELEGUNG_2026_12_06.md, PAKET_F_KAMERA_ZUM_TRUPP_2026_12_05.md</p>
+  <p class="src">Quellen: git log main (23.11. bis 07.12.2026), docs/IMPLEMENTATION_STATUS.md, docs/tasks/WELTRAUM_P1 bis P6, STERNKARTE_GEFECHTSFENSTER_2026_12_07.md, SCHIFFSGRUPPEN_FEINDE_ROHIDS_2026_12_07.md, TASTENBELEGUNG_2026_12_06.md, PAKET_F_KAMERA_ZUM_TRUPP_2026_12_05.md</p>
 </section>
 
 <!-- ============================ TEIL II ============================ -->
@@ -694,7 +696,7 @@ details.woche .w-inhalt ul{margin:0 0 6px}
   <div class="eyebrow">09 · STERNKARTE UND REISE</div>
   <h2>Sternkarte und Reise</h2>
   <p>Das System <strong>Börner</strong>: Planet Mare Nostrum mit den Monden Neralis, Vesper und Asterholm (Heimat), dazu der Planet Eldaron mit der Station Polisa.</p>
-  <div class="note"><b>STAND 07.12.</b>Die Sternkarte ordnet Orte seit dem 30.11. nach Welten und Karten (Baum Körper, Karte, Ort; z. B. liegen Handelsposten und Müllers Farm beide auf der Karte Kestrel). Schiffswahl, Kurs und Flugmodus stehen in einem Band unten. Eine zweite, größere Sternkarte („Blankenstein“) mit Trümmergürtel ist gebaut, aber noch nicht über das Menü erreichbar; dieses Kapitel beschreibt die Karte der normalen Kampagne.</div>
+  <div class="note"><b>STAND 07.12.</b>Die Sternkarte ordnet Orte seit dem 30.11. nach Welten und Karten (Baum Körper, Karte, Ort; z. B. liegen Handelsposten und Müllers Farm beide auf der Karte Kestrel). Schiffswahl, Kurs und Flugmodus stehen in einem Band unten. Eine zweite, größere Sternkarte („Blankenstein“) mit Trümmergürtel und Wrackstation ist gebaut, aber noch nicht über das Menü erreichbar; dieses Kapitel beschreibt die Karte der normalen Kampagne.</div>
   <h3>Ansehen ist nicht reisen</h3>
   <p>Die Sternkarte zeigt links einen Baum aus Planeten und Monden, je Himmelskörper mit einem <strong>OM</strong>-Knopf für die Orbitansicht. Filter: „Nur Orte mit Aufträgen“ und „Nur Orte mit Händlern“. Der Schalter „Treibstoff &amp; Reichweite“ (Vorschau mit <kbd>Alt</kbd>) zeigt, was erreichbar ist. Eine Ansicht zu öffnen bewegt kein Schiff. Unerkundetes bleibt schwarz.</p>
   <figure class="shot" data-shot="sternkarte_treibstoff_reichweite" data-datei="sternkarte_treibstoff_reichweite.jpg" data-motiv="Sternkarte Börner mit Ortsbaum links, Planeten und Orten in der Mitte, Schiff, Kurs und „Treibstoff & Reichweite“ rechts" data-weg="Nach dem Abheben Leiste „Sternkarte“ öffnen, Schalter einschalten"></figure>
@@ -1010,6 +1012,12 @@ details.woche .w-inhalt ul{margin:0 0 6px}
   <h2>Raumkampf</h2>
   <figure class="shot" data-shot="grafik_raumkampf" data-datei="grafik_raumkampf.svg" data-motiv="Erste Raumbegegnung bei Fernwacht mit Schiffswerten und Aktionen" data-weg="Grafik (SVG) aus den Werten dieses Kapitels, docs/handbook/shots/"></figure>
   <p>Die erste Begegnung kommt mit Auftrag 5 bei Fernwacht: Ein feindlicher Pallasch greift einen neutralen Sturmvogel an. Aktionen: angreifen, retten, zurückziehen.</p>
+  <h3 id="gefechtsfenster">Gefechtsfenster und Schiffsgruppen</h3>
+  <ul>
+    <li><strong>Gefechtsfenster:</strong> ein kompakter Hinweis mit Stahlrand rechts unten über der Orts- und Flugleiste. Er zeigt das Zeichen des ersten Gegners, Rumpfbalken für Gegner und eigenes Schiff und die Knöpfe zum Angreifen und Abbrechen (beim Notruf zusätzlich Bergen). Er verdeckt weder Navigation noch Ortsbaum.</li>
+    <li><strong>Schiffsgruppen-Leiste</strong> (Orbit- und Tiefraumkarte): zeigt nur deine eigenen Schiffe. Piratenverbände tauchen dort nicht als Gruppe auf, ein abgefangenes Schiff heißt „Abgefangen“.</li>
+  </ul>
+  <p class="src">Quellen: scripts/meta/campaign_space_encounter_presenter.gd, scripts/ui/space_wing_panel.gd; Tasks STERNKARTE_GEFECHTSFENSTER_2026_12_07, SCHIFFSGRUPPEN_FEINDE_ROHIDS_2026_12_07</p>
   <ul>
     <li>Rumpf 100, dazu Schild (Pallasch 48, Sturmvogel 24).</li>
     <li>Waffen: Panther S3 (Schaden 4, 2,5 Schuss/s, Reichweite 10), Badger S2 (3, 2,8/s, 9). Eine Schusslinie trifft das erste Schiff auf der Linie.</li>
@@ -1019,30 +1027,64 @@ details.woche .w-inhalt ul{margin:0 0 6px}
   <figure class="shot" data-shot="raumkampf_erstbegegnung" data-motiv="Orbitbegegnung: feindlicher Pallasch, bedrängter Sturmvogel, Aktionen Angreifen/Retten/Rückzug" data-weg="Kampagne, Auftrag 5 annehmen und nach Fernwacht fliegen"></figure>
 
   <h3 id="weltraumeinsaetze">Weltraumeinsätze im Trümmergürtel <span class="marke vor">noch ohne Menüeintrag</span></h3>
-  <div class="note"><b>STAND 07.12.</b>Der Code liegt auf <code>main</code>, gehört aber zur neuen Sternkarte „Blankenstein“ (v4). Die hat noch keinen Menüeintrag. Spielbar ist dieser Teil erst, wenn v4 im Menü steht. Im normalen Kampagnenstart werden W1 und W2 nicht angeboten.</div>
-  <p>Im <strong>Trümmergürtel</strong> treibt eine alte <strong>Wrackstation</strong>. Zwei Nebenaufträge der Verwaltung führen dorthin. Draußen wacht ein Piratenverband am Andocktor, drinnen hält eine Besatzung die Station.</p>
+  <div class="note"><b>STAND 07.12.</b>Alles in diesem Abschnitt liegt auf <code>main</code>, gehört aber zur neuen Sternkarte „Blankenstein“ (v4). Die hat noch keinen Menüeintrag. Aus dem Hauptmenü heraus ist dieser Teil deshalb <strong>noch nicht spielbar</strong>; er läuft bisher nur in Prüfläufen. Die normale Kampagne bietet W1 bis W3 nicht an.</div>
+  <p>Im <strong>Trümmergürtel</strong> treibt eine alte <strong>Wrackstation</strong>: ein Ring auf der Stationsachse, zwei Landepads, Frachtraum, Verwaltungsgang, Verwaltung und ein abgerissenes Modul, das nebenher treibt. Drei Aufträge der Verwaltung führen dorthin. Draußen wachen Piraten am Andocktor, drinnen hält eine Besatzung die Station.</p>
+  <figure class="shot" data-shot="wrackstation_aussen" data-datei="wrackstation_aussen.jpg" data-motiv="Die Wrackstation zwischen Asteroiden: Ring an der Achse, zwei Landepads, Frachtraum und Verwaltung (Aufnahme aus der Bildsonde)" data-weg="Bildsonde wrackstation_p4_capture.gd"></figure>
   <div class="table-wrap"><table>
     <tr><th>Auftrag</th><th>Freigabe</th><th>Am Tor</th><th>In der Station</th><th class="num">Lohn</th></tr>
-    <tr><td>W1 „Funkstille im Trümmergürtel“ (Stufe leicht)</td><td>nach Auftrag 5</td><td>ein Piratenschiff</td><td>2 Piraten; Logbuch bergen</td><td class="num">150 Cr, 4 Schrott</td></tr>
-    <tr><td>W2 „Die Station, die keiner mehr will“ (Stufe mittel)</td><td>nach W1</td><td>zwei Sturmvögel und ein Pallasch</td><td>4 Piraten; Datenkern bergen, Frachtraum durchsuchen</td><td class="num">350 Cr, 8 Schrott, 2 Raketen</td></tr>
+    <tr><td>W1 „Funkstille im Trümmergürtel“ (leicht)</td><td>nach Auftrag 5</td><td>ein Sturmvogel</td><td>2 Piraten; Logbuch bergen</td><td class="num">150 Cr, 4 Bergungsgut</td></tr>
+    <tr><td>W2 „Die Station, die keiner mehr will“ (mittel)</td><td>nach W1</td><td>zwei Sturmvögel und ein Pallasch</td><td>4 Piraten; Datenkern bergen, Frachtraum durchsuchen</td><td class="num">350 Cr, 8 Bergungsgut, 2 Raketen</td></tr>
+    <tr><td>W3 „Piratennest“ (Stufe wählbar)</td><td>nach W2, wiederholbar nach 3 Heimlandungen</td><td>je nach Stufe</td><td>Nest räumen, Waffenlager bergen oder sprengen</td><td class="num">150 / 350 / 800 Cr</td></tr>
   </table></div>
   <ol class="steps">
-    <li><span><strong>Durch den Gürtel fliegen.</strong> Die Asteroiden liegen als Streufeld mit Gassen. Ein Aufprall kostet Rumpf und hält das Schiff 2,5 s fest, bei voller Fahrt zerstört er es. Im Streufeld nur in Schleichfahrt fliegen. Eine rote Kurslinie mit „Kollision!“ warnt vorher.</span></li>
-    <li><span><strong>Torwache schlagen.</strong> Sie startet, sobald ein eigenes Schiff mit angenommenem W1/W2 im Orbit steht. Die Piraten verfolgen dich, sobald sie dich sehen. Asteroiden verdecken Radar und Schusslinie, auf beiden Seiten. Der Autopilot startet bei Radarkontakt nicht, also von Hand fliegen.</span></li>
+    <li><span><strong>Durch den Gürtel fliegen.</strong> Die Asteroiden liegen als Streufeld über der ganzen Karte, mit freien Gassen und freiem Raum um das Tor. Der Autopilot folgt den Gassen. Ein Aufprall kostet Rumpf und hält das Schiff 2,5 s fest, bei voller Fahrt zerstört er es. Im dichten Streufeld nur in Schleichfahrt fliegen; eine rote Kurslinie mit „Kollision!“ warnt beim Handflug.</span></li>
+    <li><span><strong>Torwache schlagen.</strong> Sie startet, sobald ein eigenes Schiff mit angenommenem Auftrag im Orbit steht. Die Piraten verfolgen dich, sobald sie dich sehen. Asteroiden verdecken Radar und Schusslinie, auf beiden Seiten. Bei Radarkontakt startet der Autopilot nicht, dann von Hand fliegen.</span></li>
     <li><span><strong>Andocken.</strong> Das Tor bleibt gesperrt, solange ein feindliches Schiff höchstens 12 Felder davor steht.</span></li>
     <li><span><strong>Station räumen</strong> wie einen Bodeneinsatz: Piraten ausschalten, Beute aufnehmen, zurück zum Schiff. Die Beute wird beim Abschluss über die Fracht gebucht.</span></li>
+    <li><span><strong>Heimflug.</strong> Der Autopilot findet durch die Gassen wieder hinaus. Erst die Landung zu Hause bringt den Lohn.</span></li>
   </ol>
-  <div class="offen"><b>BEKANNT</b>Der Autopilot fliegt beim Abflug von der Wrackstation noch eine gerade Linie zum Kartenrand und prallt dabei auf Asteroiden. Bis zur Behebung durch die Gasse von Hand hinausfliegen. Im Orbit gibt es keinen Schiffsverlust: Eine Niederlage am Tor vertreibt nur die Piraten. Bei W2 kämpft im Raum nur ein Schiff, auch wenn zwei empfohlen sind.</div>
-  <p class="src">Quellen: data/singleplayer/side_jobs.json (side_space_w1, side_space_w2), data/space/space_tiers.json, asteroid_fields.json, station_dock_sites.json; Tasks WELTRAUM_P1, P1B, P2, P4, P4B, P5</p>
-  <figure class="shot" data-shot="truemmerguertel_gasse" data-motiv="Trümmergürtel-Orbit: Pallasch in einer Gasse zwischen Asteroiden, rote Kurslinie mit „Kollision!“" data-weg="Erst nach v4-Menüeintrag: v4-Kampagne, zum Trümmergürtel springen, Kurs in einen Brocken legen"></figure>
-  <figure class="shot" data-shot="wrackstation_torwache" data-motiv="Torwache an der Wrackstation: Piratenverband in Rostrot vor dem Andocktor, Gefechtsfenster mit Kontakten" data-weg="Erst nach v4-Menüeintrag: W1 annehmen, in den Trümmergürtel-Orbit fliegen"></figure>
-  <figure class="shot" data-shot="wrackstation_innenkampf" data-motiv="Trupp im Frachtraum der Wrackstation, Piraten in Deckung, Beute-Interaktion „Logbuch“" data-weg="Erst nach v4-Menüeintrag: W1, nach dem Sieg am Tor andocken und aussteigen"></figure>
+  <figure class="shot" data-shot="truemmerguertel_gasse" data-datei="truemmerguertel_gasse.jpg" data-motiv="Orbitkarte des Trümmergürtels: Streufeld mit Gassen, markierte dichte Zonen, Wrackstation mit Andocktor, links unten der Pallasch (Aufnahme aus der Bildsonde)" data-weg="Bildsonde weltraum_p1b_orbit_bild_probe, Gesamtansicht"></figure>
+  <figure class="shot" data-shot="wrackstation_torwache" data-datei="wrackstation_torwache.jpg" data-motiv="Sternkarte mit dem kompakten Gefechtsfenster „Piraten im Trümmergürtel“ rechts unten: Rumpfbalken, „Piraten angreifen“, „Gefecht abbrechen“ (gestellte Prüfaufnahme)" data-weg="Bildsonde zum Gefechtsfenster, Begegnung im Trümmergürtel"></figure>
+  <figure class="shot" data-shot="wrackstation_innenkampf" data-datei="wrackstation_innenkampf.jpg" data-motiv="Piratennest (Stufe leicht): Pallasch auf Pad 01, der Trupp am Frachtraum mit Barrikaden, oben die Verwaltung" data-weg="Aufnahme aus dem W3-Ablaufprüfer (1280×720)"></figure>
+  <figure class="shot" data-shot="wrackstation_beute" data-datei="wrackstation_beute.jpg" data-motiv="W1: „Logbuch bergen · Erledigt“ im Frachtraum" data-weg="Aufnahme aus dem W1-Ablaufprüfer (1280×720)"></figure>
+
+  <h3 id="piratennest">W3 „Piratennest“: Stufenwahl, Barrikaden, lebende Station <span class="marke vor">noch ohne Menüeintrag</span></h3>
+  <p>Die Rostkrähen sind zurück und haben die Station verschanzt. Beim Annehmen wählst du die Stufe; der Lohn im Kartenkopf zeigt, was die gewählte Stufe bringt.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Stufe</th><th>Am Tor</th><th class="num">Piraten innen</th><th class="num">Empfohlen</th><th class="num">Lohn</th></tr>
+    <tr><td>Leicht</td><td>ein Sturmvogel</td><td class="num">2</td><td class="num">1 Schiff, 2 Leute</td><td class="num">150 Cr, 4 Bergungsgut</td></tr>
+    <tr><td>Mittel</td><td>zwei Sturmvögel, ein Pallasch</td><td class="num">4</td><td class="num">2 Schiffe, 4 Leute</td><td class="num">350 Cr, 8 Bergungsgut, 2 Raketen</td></tr>
+    <tr><td>Schwer</td><td>sechs Sturmvögel</td><td class="num">8</td><td class="num">2 Schiffe, 4 Leute</td><td class="num">800 Cr, 10 Bergungsgut</td></tr>
+  </table></div>
+  <ul>
+    <li><strong>Barrikaden</strong> aus Frachtkisten im Frachtraum, im Verwaltungsgang und in der Verwaltung: nicht begehbar, geben Deckung, die Sicht bleibt frei. Jede lässt eine Lücke.</li>
+    <li><strong>Abwechslung:</strong> drei Varianten verteilen die Piraten bei jeder Wiederholung anders.</li>
+    <li><strong>Waffenlager</strong> in der Verwaltung: <em>bergen</em> bringt Waffen und Raketen (schwer: Raketenwerfer), <em>sprengen</em> bringt Ruf bei Verwaltung und Templern. Beides geht nicht. Frachtkisten kannst du zusätzlich durchsuchen.</li>
+    <li><strong>Nach W2</strong> ist die Station beim freien Besuch heller, und ein Bergungsshuttle schwebt neben Pad 02.</li>
+    <li><strong>Nach dem ersten W3-Sieg</strong> steht dort ein Außenposten, der Bergungsgut ankauft. Piraten-Abfänge auf der Reise werden halb so häufig.</li>
+    <li><strong>Bleibt W3 sechs Heimlandungen liegen,</strong> meldet die Verwaltung einmal Piratenüberfälle auf Frachter.</li>
+  </ul>
+  <figure class="shot" data-shot="w3_stufenwahl" data-datei="w3_stufenwahl.jpg" data-motiv="Smart Mobile: Auftrag „Piratennest“ mit den Knöpfen Leicht 150 Cr, Mittel 350 Cr, Schwer 800 Cr" data-weg="Blankenstein-Kampagne nach W2, Smart Mobile (Aufnahme aus der Bildsonde)"></figure>
+  <figure class="shot" data-shot="w3_barrikaden" data-datei="w3_barrikaden.jpg" data-motiv="Draufsicht auf die Station mit den Barrikaden aus Frachtkisten in Frachtraum, Gang und Verwaltung" data-weg="Bildsonde weltraum_p6_capture.gd"></figure>
+  <figure class="shot" data-shot="w3_barrikaden_frachtraum" data-datei="w3_barrikaden_frachtraum.jpg" data-motiv="Frachtraum mit Barrikaden, daneben der Ring an der Achse" data-weg="Bildsonde weltraum_p6_capture.gd"></figure>
+  <figure class="shot" data-shot="w3_aussenposten" data-datei="w3_aussenposten.jpg" data-motiv="Lebende Station: Bergungsshuttle neben Pad 02 und Container des Außenpostens" data-weg="Bildsonde weltraum_p6_capture.gd"></figure>
+
+  <h3 id="weltraum-maengel">Bekannte Mängel im Weltraum (Stand 07.12.)</h3>
+  <ul>
+    <li><strong>W3-Ablauf rot (66/1):</strong> Im letzten Durchlauf rückt der Trupp nach dem geräumten Frachtraum nicht in die Verwaltung vor, obwohl die Befehle angenommen werden und die Wege frei sind. Die Ursache ist nicht belegt; es könnte auch andere Einsätze treffen.</li>
+    <li><strong>Nur strukturell geprüft:</strong> Waffenlager, Rückkehr, Lohn und Außenposten von W3 wurden in keinem echten Durchlauf erreicht.</li>
+    <li><strong>Balance offen:</strong> Häufigkeit und Stärke der Piratenangriffe auf Sprüngen sind Startwerte. „Schwer“ ist mit einem Schiff kaum zu gewinnen, und im Raum kämpft bisher nur ein eigenes Schiff.</li>
+    <li><strong>Kein Schiffsverlust:</strong> Eine Niederlage am Tor vertreibt nur die Piraten, der Auftrag bleibt angenommen.</li>
+    <li><strong>Interne Kennung auf der Orbitkarte:</strong> Das feindliche Schiff trägt dort teilweise noch einen technischen Namen („hostile_buccaneer“), zu sehen in Aufnahmen vom 07.12.</li>
+    <li><strong>W1-Ablauf (88/1):</strong> Heimweg, Landung und Belohnung sind grün; rot ist nur die Prüfung, dass der echte Kampagnenordner unverändert blieb. Ursache nicht belegt.</li>
+  </ul>
+  <p class="src">Quellen: data/singleplayer/side_jobs.json (side_space_w1 bis w3), data/space/space_tiers.json, wrack_world.json, asteroid_fields.json, station_dock_sites.json; Tasks WELTRAUM_P1, P1B, P2, P4, P4B, P5, P6; DIRIGENT_UEBERGABE_2026_12_07; docs/IMPLEMENTATION_STATUS.md</p>
 
   <h3 id="piraten-reise">Piraten auf der Reise</h3>
-  <div class="note"><b>STAND 07.12.</b>Seit Weltraum-Paket P3 (<code>c4f0d1fdb</code>) im Spiel. Chance, Aufladung und Lohn sind Startwerte und können sich mit der Balance noch ändern.</div>
+  <div class="note"><b>STAND 07.12.</b>Seit Weltraum-Paket P3 (<code>c4f0d1fdb</code>) im Spiel, auch in der normalen Kampagne; im echten Spielweg durchgespielt wurde er bisher nur auf der Blankenstein-Karte. Chance, Aufladung und Lohn sind Startwerte und noch nicht abgestimmt.</div>
   <p>Ein Quantumsprung kann unterwegs abgefangen werden. Dann reißt der Sprung zwischen 35 und 65 % der Strecke ab, und dein Schiff steht im leeren Tiefraum. Ein Piraten-Sturmvogel oder -Pallasch taucht 25 bis 45 Hexfelder entfernt auf, nie direkt vor dem Bug. Du musst nicht kämpfen: Entkommen ist der Normalfall.</p>
   <ul>
-    <li><strong>Wie oft:</strong> 12 % je Sprung, mit Ziel nahe einem Asteroidenfeld 20 %. Drei von vier Abfängen kommen von einem Sturmvogel, einer von einem Pallasch.</li>
+    <li><strong>Wie oft:</strong> 12 % je Sprung, an einem Asteroidenfeld 20 % (gibt es nur auf der Blankenstein-Karte). Nach dem ersten W3-Sieg die Hälfte. Drei von vier Abfängen kommen von einem Sturmvogel, einer von einem Pallasch.</li>
     <li><strong>Wann nie:</strong> vor Abschluss von Auftrag 5 (Notruf bei Fernwacht), beim Sprung zum Orbit eines angenommenen Hauptauftrags, und in den zwei Sprüngen nach einem Abfang. Lern- und Nebenaufträge schützen nicht.</li>
     <li><strong>Warnanzeige:</strong> Im Gefechtsfenster steht „Piraten-Abfang“ mit Schiffstyp, Abstand in Metern und Himmelsrichtung, dazu ein Aufladebalken. Die Sternkarte zeigt die Tiefraumkarte mit einem Pfeil zum Piraten.</li>
     <li><strong>Entkommen:</strong> Der Quantumantrieb lädt 18 s, dann ist „Weiterspringen“ frei. Oder du fliegst per Rechtsklick weg: Bei 60 Hexfeldern Abstand gibt der Pirat auf. In beiden Fällen geht der Sprung zum alten Ziel weiter.</li>
@@ -1052,8 +1094,7 @@ details.woche .w-inhalt ul{margin:0 0 6px}
     <li>Die Weltpause (<kbd>P</kbd>) hält Aufladung und Pirat an.</li>
   </ul>
   <p class="src">Quellen: data/space/interdiction.json, data/space/space_tiers.json (abfang, abfang_pallasch), scripts/mission/space_interdiction_rules.gd; Task WELTRAUM_P3_PIRATEN_AUF_DER_REISE_2026_12_07</p>
-  <figure class="shot" data-shot="piraten_abfang_warnung" data-datei="piraten_abfang_warnung.jpg" data-motiv="Piraten-Abfang im Tiefraum: Piraten-Pallasch 320 m Richtung SW mit Pfeil auf der Karte, rechts unten die Warnanzeige mit Rumpfbalken, Aufladung „Quantumantrieb lädt · 3 s“, gesperrtes „Weiterspringen“ und „Piraten angreifen“" data-weg="Nach Auftrag 5 springen, bis ein Abfang kommt (Aufnahme aus dem P3-Prüfer, v4-Sternkarte mit Auftrag W1)"></figure>
-  <figure class="shot" data-shot="piraten_abfang_flucht" data-datei="piraten_abfang_flucht.jpg" data-motiv="18 s später: „Quantumantrieb bereit“, „Weiterspringen“ ist frei. Wer nicht wegfliegt, hat den Piraten bald am Rumpf (hier 112 m, Aufprall, Rumpf 97)" data-weg="Im Abfang 18 s warten (Aufnahme aus dem P3-Prüfer)"></figure>
+  <figure class="shot" data-shot="piraten_abfang_warnung" data-datei="piraten_abfang_warnung.jpg" data-motiv="Piraten-Abfang im Tiefraum: Pfeil zum Piraten-Sturmvogel, links die Schiffsgruppe „Abgefangen“, oben der Speicherhinweis, rechts unten das Gefechtsfenster mit Aufladung und gesperrtem „Weiterspringen“" data-weg="Nach Auftrag 5 springen, bis ein Abfang kommt (Aufnahme aus dem Prüfer, Blankenstein-Karte)"></figure>
   <figure class="shot" data-shot="piraten_weitersprung" data-datei="piraten_weitersprung.jpg" data-motiv="Nach „Weiterspringen“: Die Sternkarte zeigt den Pallasch wieder auf dem Weg zum alten Ziel Trümmergürtel. Das Fenster rechts unten ist schon die Torwache von W1 am Ziel, nicht mehr der Abfang" data-weg="Im Abfang „Weiterspringen“ drücken (Aufnahme aus dem P3-Prüfer, v4-Sternkarte)"></figure>
 </section>
 
@@ -1322,8 +1363,8 @@ python scripts/tests/run_hex_enet_regression.py</pre>
   <h3>Nachträge vom 07.12.2026</h3>
   <ul>
     <li><strong>Missionscontroller:</strong> Der erste Schritt der Aufteilung ist erledigt (Client-Quittungen, Pilotenwahl, Transportpräsenz, Absetzfolge, Abflug, Einzelbefehle, Befehlspläne, Truppausführung und Schiffskarten in eigenen Besitzern). Der zweite Schritt (Abläufe) ist vorgemerkt: <code>MISSIONSCONTROLLER_AUFTEILUNG_ABLAEUFE_VORMERKUNG_2026_12_05.md</code>.</li>
-    <li><strong>Neue Sternkarte „Blankenstein“ (v4):</strong> kein Menüeintrag (<code>request_v4_solo_experimental</code> ruft nur der Prüfstand auf). Trümmergürtel, Wrackstation und die Raumaufträge W1 und W2 sind erst spielbar, wenn v4 im Menü steht.</li>
-    <li><strong>Raumauftrag W1:</strong> Im Ablaufprüfer ist ein Punkt rot (88/1), die Ursache ist offen. Ebenfalls offen: Verlust- und Ersatzweg für ein im Orbit zerstörtes Schiff.</li>
+    <li><strong>Neue Sternkarte „Blankenstein“ (v4):</strong> kein Menüeintrag (<code>request_v4_solo_experimental</code> ruft nur der Prüfstand auf). Trümmergürtel, Wrackstation und die Raumaufträge W1 bis W3 sind erst spielbar, wenn v4 im Menü steht.</li>
+    <li><strong>Weltraum:</strong> W3-Ablauf rot, Balance offen, kein Verlustweg für ein im Orbit zerstörtes Schiff. Liste unter <a href="#weltraum-maengel">bekannte Mängel im Weltraum</a>.</li>
     <li><strong>Pause im Mehrspieler:</strong> Späte Clients übernehmen die Host-Pause (05.12.). Luftbefehle während der Pause sind als Designfrage offen (KE7).</li>
     <li><strong>Wiederanflug nach Abbruch:</strong> am 02.12. bearbeitet (Wiederanflug über die Sternkarte gesichert); für dieses Handbuch nicht erneut nachgemessen.</li>
     <li><strong>Hochladen:</strong> Kapitel 4 und 5 beschreiben das Hochladen noch mit dem Stand 30.11.; seit dem 01.12. läuft es über die Verwaltung auf Polisa.</li>
@@ -1379,7 +1420,7 @@ python scripts/tests/run_hex_enet_regression.py</pre>
 <section id="bildliste" data-kapitel>
   <div class="eyebrow">ANHANG B</div>
   <h2>Bildliste</h2>
-  <p>Alle Bildstellen dieses Handbuchs. Ein Bild erscheint automatisch, sobald unter <code>docs/handbook/shots/</code> eine PNG mit der ID als Namen liegt (z. B. <code>shots/flugdeck_plaetze.png</code>, am besten 1920×1080) oder die Bildstelle mit <code>data-datei</code> auf eine JPG- oder SVG-Datei zeigt. Screenshots stammen aus echten Spielaufnahmen (Codestand 87319dbc1, Vulkan, 1920×1080, verkleinert), Grafiken sind aus den Werten der Kapitel gezeichnet. Die gleiche Liste steht in <code>docs/handbook/SCREENSHOTS.md</code>.</p>
+  <p>Alle Bildstellen dieses Handbuchs. Ein Bild erscheint automatisch, sobald unter <code>docs/handbook/shots/</code> eine PNG mit der ID als Namen liegt (z. B. <code>shots/flugdeck_plaetze.png</code>, am besten 1920×1080) oder die Bildstelle mit <code>data-datei</code> auf eine JPG- oder SVG-Datei zeigt. Screenshots stammen aus echten Spielaufnahmen (Codestand 87319dbc1, Vulkan, 1920×1080, verkleinert; die Weltraum-Bilder aus Prüfläufen und Bildsonden der Weltraumpakete vom 07.12., teils 1280×720), Grafiken sind aus den Werten der Kapitel gezeichnet. Die gleiche Liste steht in <code>docs/handbook/SCREENSHOTS.md</code>.</p>
   <p id="bildzaehler" class="muted"></p>
   <div class="table-wrap"><table id="bildtabelle"><tr><th>ID</th><th>Kapitel</th><th>Motiv</th><th>Weg im Spiel</th><th>Status</th></tr></table></div>
 </section>
@@ -1387,12 +1428,13 @@ python scripts/tests/run_hex_enet_regression.py</pre>
 <section id="ueber" data-kapitel>
   <div class="eyebrow">ANHANG C</div>
   <h2>Über dieses Handbuch</h2>
-  <p><strong>Aktualisiert am 07.12.2026</strong> auf <code>main 06dc030b6</code>: neues Kapitel <a href="#rueckblick">„Die letzten zwei Wochen“</a>, dazu Nachträge in den Kapiteln 2, 3, 4, 9, 10, 12, 18, 19, 20, 21 und 29 (Hauptmenü, Hochladen, Sternkarte, Volltanken, Tasten und Minimap, Speichern in der Feuerpause, Pause für späte Clients, Editor-Drehen, Einstellungen, Baustellen). Diese Nachträge sind gegen Code, Daten und Statuseinträge geprüft. Alle übrigen Werte und Tabellen haben weiter den Grundstand vom 30.11. und wurden nicht erneut vollständig gegen den Code gelesen.</p>
+  <p><strong>Weltraum nachgezogen am 07.12.2026</strong> auf <code>main ac70f7082</code>: Kapitel 17 mit Gefechtsfenster, Schiffsgruppen, Wrackstation, Piratennest und bekannten Mängeln; dazu passende Sätze in den Kapiteln 1, 2, 9, 29 und im Rückblick.</p>
+  <p><strong>Davor am 07.12.2026</strong> auf <code>main 06dc030b6</code>: neues Kapitel <a href="#rueckblick">„Die letzten zwei Wochen“</a>, dazu Nachträge in den Kapiteln 2, 3, 4, 9, 10, 12, 18, 19, 20, 21 und 29 (Hauptmenü, Hochladen, Sternkarte, Volltanken, Tasten und Minimap, Speichern in der Feuerpause, Pause für späte Clients, Editor-Drehen, Einstellungen, Baustellen). Diese Nachträge sind gegen Code, Daten und Statuseinträge geprüft. Alle übrigen Werte und Tabellen haben weiter den Grundstand vom 30.11. und wurden nicht erneut vollständig gegen den Code gelesen.</p>
   <p>Grundstand: Code <code>main 3513a922b</code> vom 30.11.2026. Die Werte wurden aus Code und Daten gelesen; bei Widerspruch zu Verträgen gilt der Code. Die Werte sind Balancewerte und ändern sich; die Quellangaben unter jedem Kapitel zeigen, wo nachzusehen ist.</p>
   <p>Ältere Handbücher: <code>docs/User-Handbuch.md</code> (Mai), <code>docs/handbook/spiel_handbuch.html</code> (Juli), <code>docs/player_guide/index.html</code> (öffentlicher Leitfaden, 24.11.). Task: <code>docs/tasks/HANDBUCH_NEU_2026_12_01.md</code>.</p>
 </section>
 
-<footer>Sternenbürgerchen · Handbuch · Codestand 06dc030b6 (07.12.2026), Grundstand der Werte 3513a922b (30.11.2026)</footer>
+<footer>Sternenbürgerchen · Handbuch · Codestand ac70f7082 (07.12.2026, Weltraum), sonst 06dc030b6; Grundstand der Werte 3513a922b (30.11.2026)</footer>
 </main>
 </div>
 

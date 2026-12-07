@@ -1,0 +1,187 @@
+/* Sternenbürgerchen-Handbuch: Panzerplatten-Stil
+   Rahmen und Schriften stammen aus dem Spiel:
+   Assets/curated/ui_kit/panzerplatte/*.svg und Assets/curated/ui_fonts (Barlow, SIL OFL, siehe schrift/OFL.txt).
+   Die Datei überschreibt nur das Aussehen; Inhalt und Aufbau stehen in handbuch.html. */
+
+@font-face{font-family:"Barlow";src:url(schrift/Barlow-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Barlow";src:url(schrift/Barlow-SemiBold.ttf) format("truetype");font-weight:600;font-display:swap}
+@font-face{font-family:"Barlow Condensed";src:url(schrift/BarlowCondensed-Medium.ttf) format("truetype");font-weight:500;font-display:swap}
+@font-face{font-family:"Barlow Condensed";src:url(schrift/BarlowCondensed-SemiBold.ttf) format("truetype");font-weight:600;font-display:swap}
+@font-face{font-family:"Barlow Condensed";src:url(schrift/BarlowCondensed-Bold.ttf) format("truetype");font-weight:700;font-display:swap}
+
+:root{
+  --bg:#0c1214;--panel:#162024;--panel2:#1d2a2f;--ink:#e4e7e0;--muted:#9eabab;--line:#2e3b40;
+  --cyan:#55dbdc;--amber:#e9a43c;--red:#e5735f;--green:#8fd18b;--creme:#e8daba;
+  --head:"Barlow Condensed","Bahnschrift","Arial Narrow",sans-serif;
+  --text:"Barlow","Segoe UI",Arial,sans-serif;
+  --label:"Barlow Condensed","Bahnschrift",sans-serif;
+}
+
+/* Grund: dunkler Stahl mit schwachem Hexraster wie auf den Einsatzkarten */
+body{
+  font:17px/1.62 var(--text);
+  background-color:var(--bg);
+  background-image:
+    radial-gradient(ellipse at 50% -10%,rgba(85,219,220,.07),transparent 60%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 0l28 16.2v32.4L28 64.8 0 48.6V16.2zM28 64.8v32.4M0 97l0-0' fill='none' stroke='%23e8daba' stroke-opacity='.035'/%3E%3C/svg%3E");
+  background-attachment:fixed,scroll;
+}
+a{color:var(--cyan)}a:hover{color:#fff}
+strong{color:#fff;font-weight:600}
+
+/* Kopfleiste: Metallschiene mit Nieten wie oben im Spiel */
+header.top{
+  background:#111719;
+  border-style:solid;border-width:0 0 6px 0;
+  border-image:url(rahmen/kopfleiste.svg) 0 0 6 0 / 0 0 6px 0 round;
+  padding:20px 4vw 18px;
+}
+.brand{font:700 34px/1 var(--head);letter-spacing:.09em;color:#f2ede2}
+.brand small{font:500 13px/1.4 var(--label);letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+.edition{font:500 13.5px/1.5 var(--label);letter-spacing:.06em;color:var(--amber)}
+
+/* Seitenleiste: Schiene rechts, Reiterlampe am aktiven Kapitel */
+aside.nav{
+  border-style:solid;border-width:0 6px 0 0;
+  border-image:url(rahmen/leiste.svg) 0 6 0 0 / 0 6px 0 0 round;
+  padding-right:16px;
+}
+aside.nav label{font:500 13px var(--label);letter-spacing:.14em;text-transform:uppercase}
+#suche{
+  border:0;border-radius:0;font:16px var(--text);
+  border-style:solid;border-width:3px;
+  border-image:url(rahmen/feld.svg) 3 fill / 3px;
+  padding:8px 12px;
+}
+#suche:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+aside.nav .teil{font:600 13px/1.4 var(--label);letter-spacing:.2em;color:var(--amber);margin:22px 0 6px}
+aside.nav a{font:500 16.5px/1.3 var(--label);letter-spacing:.02em;padding:6px 0 6px 14px;border-bottom:1px solid #1a2327;box-shadow:0 1px 0 rgba(232,218,186,.04);position:relative}
+aside.nav a::before{content:"";position:absolute;left:2px;top:50%;width:5px;height:5px;margin-top:-2.5px;border-radius:50%;background:#2a363b}
+aside.nav a:hover::before{background:var(--amber)}
+aside.nav a.aktiv{color:#fff}
+aside.nav a.aktiv::before{background:var(--cyan);box-shadow:0 0 6px var(--cyan)}
+
+/* Überschriften in der Menüschrift des Spiels */
+h1,h2,h3,h4{font-family:var(--head)}
+h1{font-weight:700;text-transform:uppercase;letter-spacing:.03em;line-height:1.02;color:#f2ede2}
+h2{font-weight:600;text-transform:uppercase;letter-spacing:.04em;font-size:34px;color:#f2ede2}
+h3{font-weight:600;font-size:24px;letter-spacing:.02em}
+h4{font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:15.5px;color:var(--cyan)}
+.eyebrow{font:600 13.5px/1.5 var(--label);letter-spacing:.22em;color:var(--amber)}
+.lead{font-size:19.5px;color:#d3d7cf}
+caption{font:600 15px var(--label);letter-spacing:.12em;text-transform:uppercase}
+
+/* Kapiteltrenner: eingelassene Fuge */
+section{
+  border-style:solid;border-width:0 0 4px 0;
+  border-image:url(rahmen/trennlinie.svg) 0 0 4 0 / 0 0 4px 0 stretch;
+}
+
+/* Teilkopf: großes Fenster mit Kopfblech, Schrauben und Lämpchen */
+.teilkopf{
+  border-style:solid;border-width:45px 26px 26px 26px;
+  border-image:url(rahmen/fenster.svg) 60 34 34 34 fill / 45px 26px 26px 26px stretch;
+  background:none;padding:10px 12px 6px;
+}
+.teilkopf .eyebrow{margin:-37px 0 25px 6px;color:var(--creme);letter-spacing:.3em}
+.teilkopf h2{font-size:44px}
+
+/* Tafeln: Karten, Wochen, Tabellen */
+.card,details.woche{
+  background:none;
+  border-style:solid;border-width:10px;
+  border-image:url(rahmen/tafel.svg) 10 fill / 10px stretch;
+}
+.card{padding:8px 10px}
+.card h4{margin:2px 0 6px}
+details.woche>summary{padding:6px 10px}
+details.woche>summary .w-titel{font:600 23px/1.2 var(--head);text-transform:uppercase;letter-spacing:.03em}
+details.woche>summary .w-zeit{font:600 13px/1.5 var(--label);letter-spacing:.14em}
+details.woche>summary::before{font:600 22px/1 var(--head)}
+details.woche .w-inhalt{border-top:0;background:url(rahmen/trennlinie.svg) top left/100% 4px no-repeat;padding-top:8px}
+
+.table-wrap{
+  border-style:solid;border-width:10px;
+  border-image:url(rahmen/tafel.svg) 10 fill / 10px stretch;
+  padding:2px;
+}
+table{font-size:15px}
+th{
+  background:linear-gradient(#435259,#2a353a);color:var(--creme);
+  font:600 14px/1.3 var(--label);letter-spacing:.1em;text-transform:uppercase;
+  border-bottom:1px solid #0a0f11;box-shadow:inset 0 1px 0 rgba(232,218,186,.3);
+}
+td{border-bottom:1px solid #0f1517;box-shadow:0 1px 0 rgba(232,218,186,.04)}
+tbody tr:hover td{background:rgba(85,219,220,.04)}
+
+/* Hinweise: Platte mit Statuslämpchen links */
+.note,.offen,.abw{
+  position:relative;background:none;
+  border-style:solid;border-width:10px;
+  border-image:url(rahmen/karte.svg) 10 fill / 10px stretch;
+  padding:4px 8px 4px 18px;
+}
+.note::before,.offen::before,.abw::before{
+  content:"";position:absolute;left:0;top:4px;bottom:4px;width:3px;border-radius:1px;
+  background:var(--amber);box-shadow:0 0 8px var(--amber);
+}
+.offen::before{background:var(--red);box-shadow:0 0 8px var(--red)}
+.abw::before{background:var(--cyan);box-shadow:0 0 8px var(--cyan)}
+.note b,.offen b,.abw b{font:600 13px/1.4 var(--label);letter-spacing:.18em}
+
+/* Bilder: Metallrahmen mit Schraube */
+figure.shot .rahmen{
+  border-style:solid;border-width:8px;
+  border-image:url(rahmen/tooltip.svg) 8 fill / 8px stretch;
+  background:none;
+}
+figure.shot figcaption{font-size:14px;border-left:2px solid var(--amber)}
+.platzhalter{background:repeating-linear-gradient(135deg,#141c1f 0 14px,#182226 14px 28px);border:1px dashed #4a585e}
+.platzhalter .ph-titel{font:600 13px var(--label);letter-spacing:.2em}
+.platzhalter .ph-motiv{font:600 21px/1.25 var(--head)}
+
+/* Knöpfe und Tasten wie im Spiel */
+.aufklapp,dialog button{
+  background:none;border-radius:0;color:var(--ink);
+  border-style:solid;border-width:8px;
+  border-image:url(rahmen/knopf_normal.svg) 8 fill / 8px stretch;
+  padding:0 10px;font:600 15px/2 var(--label);letter-spacing:.1em;text-transform:uppercase;
+}
+.aufklapp:hover,dialog button:hover{border-image-source:url(rahmen/knopf_hover.svg)}
+.aufklapp:active,dialog button:active{border-image-source:url(rahmen/knopf_gedrueckt.svg)}
+kbd{
+  background:none;border-radius:0;
+  border-style:solid;border-width:5px;
+  border-image:url(rahmen/knopf_normal.svg) 8 fill / 5px stretch;
+  padding:0 3px;font:600 .92em/1.2 var(--label);letter-spacing:.04em;color:#f2ede2;
+}
+code{background:#0a1012;border:0;border-radius:0;box-shadow:inset 0 1px 0 #030506,0 1px 0 rgba(232,218,186,.14)}
+.formel{background:#0a1012;border:0;box-shadow:inset 0 2px 0 #030506,0 1px 0 rgba(232,218,186,.18)}
+.steps>li{border-top:0;background:url(rahmen/trennlinie.svg) top left/100% 4px no-repeat}
+.steps>li::before{font:700 26px var(--head)}
+dl.dir dt{font:600 17px var(--head);letter-spacing:.04em;text-transform:uppercase}
+.marke{font:600 12px/1.4 var(--label);letter-spacing:.1em;border-radius:0}
+
+#suchtreffer{
+  border-style:solid;border-width:14px 14px 10px 10px;
+  border-image:url(rahmen/karte_gewaehlt.svg) 14 14 10 10 fill / 14px 14px 10px 10px stretch;
+  padding:0 4px;
+}
+dialog{
+  background:none;
+  border-style:solid;border-width:8px;
+  border-image:url(rahmen/tooltip.svg) 8 fill / 8px stretch;
+}
+
+@media print{
+  body{background:#fff;font-family:var(--text)}
+  header.top,aside.nav,section,.teilkopf,.card,details.woche,.table-wrap,.note,.offen,.abw,figure.shot .rahmen,kbd,#suchtreffer{border-image:none}
+  header.top{border-bottom:2px solid #333}
+  .teilkopf,.card,details.woche,.table-wrap,.note,.offen,.abw{border:1px solid #999}
+  section{border-bottom:1px solid #999}
+  .teilkopf .eyebrow{margin:0 0 6px;color:#555}
+  th{background:#eee;color:#111;box-shadow:none}
+  h1,h2,.brand{color:#111}
+}
+
+@media(max-width:980px){aside.nav{border-image:none;border-width:0;padding-right:0}}

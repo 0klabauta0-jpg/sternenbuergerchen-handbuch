@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sternenbürgerchen – Erster Start</title>
+<link rel="stylesheet" href="stil/panzerplatte.css">
+<style>
+body{margin:0;color:var(--ink)}
+.seite{max-width:900px;margin:0 auto;padding:48px 5vw 40px}
+h1{font:700 clamp(30px,4vw,48px)/1.05 var(--head);letter-spacing:.05em;text-transform:uppercase;color:#f2ede2;margin:0 0 10px}
+.einleitung{font-size:18px;line-height:1.6;color:#d8dbd3;margin:0 0 30px}
+.schritt{border-style:solid;border-width:10px;border-image:url(stil/rahmen/tafel.svg) 10 fill / 10px stretch;padding:10px 16px 10px;margin:0 0 20px}
+.schritt .nr{font:600 13px var(--label);letter-spacing:.22em;color:var(--amber)}
+.schritt h2{margin:4px 0 10px;font-size:24px;text-transform:uppercase;letter-spacing:.03em;color:#f2ede2}
+.schritt p,.schritt li{font-size:16.5px;line-height:1.6;color:#cfd4cc}
+.schritt ol{margin:0 0 6px;padding-left:22px}
+.knopfname{font:600 15px var(--label);letter-spacing:.06em;color:#f2ede2;background:#24303a;border:1px solid #4a5a66;padding:1px 8px;white-space:nowrap}
+.dialog{background:#0b62b4;color:#fff;font-family:"Segoe UI",sans-serif;padding:16px 20px;margin:12px 0;max-width:520px}
+.dialog b{display:block;font-size:22px;font-weight:600;margin-bottom:8px}
+.dialog .klein{font-size:14px;opacity:.9}
+.dialog .unter{display:flex;justify-content:flex-end;gap:10px;margin-top:16px}
+.dialog .unter span{border:1px solid #fff;padding:4px 14px;font-size:14px}
+.dialog .unter span.hier{background:#fff;color:#0b62b4;font-weight:600}
+.dialog u{cursor:default}
+.hinweis{font-size:15px;color:var(--muted);line-height:1.55}
+a{color:var(--amber);text-underline-offset:3px}
+</style>
+</head>
+<body>
+<div class="seite">
+  <h1>Erster Start</h1>
+  <p class="einleitung">Sternenbürgerchen ist ein privates Projekt und nicht digital signiert. Windows warnt deshalb beim ersten Start vor der Datei. Das ist normal. So startest du das Spiel trotzdem:</p>
+
+  <div class="schritt">
+    <div class="nr">◆ 01</div>
+    <h2>ZIP vor dem Entpacken freigeben</h2>
+    <ol>
+      <li>Rechtsklick auf die heruntergeladene ZIP-Datei → <span class="knopfname">Eigenschaften</span>.</li>
+      <li>Unten auf der Registerkarte „Allgemein“ steht bei <i>Sicherheit</i>: „Die Datei stammt von einem anderen Computer …“. Dort das Häkchen <span class="knopfname">Zulassen</span> setzen.</li>
+      <li><span class="knopfname">OK</span> klicken und erst <b>danach</b> entpacken (Rechtsklick → „Alle extrahieren …“).</li>
+    </ol>
+    <p class="hinweis">Warum vorher? Beim Entpacken übernehmen alle Dateien die Download-Markierung der ZIP. Gibst du die ZIP vorher frei, sind alle Dateien auf einmal frei. Fehlt das Häkchen, ist die Datei schon frei, dann einfach weiter.</p>
+  </div>
+
+  <div class="schritt">
+    <div class="nr">◆ 02</div>
+    <h2>Spiel starten</h2>
+    <p>Im entpackten Ordner <span class="knopfname">Sternenbuergerchen_rel.exe</span> doppelklicken. Die anderen Dateien (<code>.pck</code>, <code>.dll</code>) müssen im selben Ordner liegen bleiben.</p>
+  </div>
+
+  <div class="schritt">
+    <div class="nr">◆ 03</div>
+    <h2>Wenn der blaue Kasten kommt</h2>
+    <p>Erscheint dieser Hinweis, ist das der Windows-Schutz SmartScreen:</p>
+    <div class="dialog" aria-label="Nachbildung des SmartScreen-Hinweises">
+      <b>Der Computer wurde durch Windows geschützt</b>
+      <div class="klein">Von Microsoft Defender SmartScreen wurde der Start einer unbekannten App verhindert. …</div>
+      <div class="klein" style="margin-top:8px"><u>Weitere Informationen</u> ← <b style="display:inline;font-size:14px">1. hier klicken</b></div>
+      <div class="unter"><span class="hier">Trotzdem ausführen ← 2.</span><span>Nicht ausführen</span></div>
+    </div>
+    <ol>
+      <li>Auf den Link <span class="knopfname">Weitere Informationen</span> klicken.</li>
+      <li>Unten erscheint der Knopf <span class="knopfname">Trotzdem ausführen</span>. Draufklicken.</li>
+    </ol>
+    <p class="hinweis">Das ist nur beim ersten Start nötig. Die Darstellung oben ist nachgebaut; je nach Windows-Version sieht der Kasten leicht anders aus.</p>
+  </div>
+
+  <div class="schritt">
+    <div class="nr">◆ 04</div>
+    <h2>Sonderfall Windows 11: „Intelligente App-Steuerung“</h2>
+    <p>Ist auf einem Windows-11-Rechner die <i>Intelligente App-Steuerung</i> eingeschaltet (oft bei frisch eingerichteten Geräten), gibt es keinen „Trotzdem ausführen“-Knopf. Nicht signierte Programme werden dann grundsätzlich blockiert.</p>
+    <p class="hinweis">Abschalten geht unter <i>Windows-Sicherheit → App- &amp; Browsersteuerung → Einstellungen für intelligente App-Steuerung</i>. Achtung: Einmal ausgeschaltet, lässt sie sich nur durch Neuinstallation von Windows wieder einschalten. Das entscheidet jeder selbst; im Zweifel auf einem anderen Rechner spielen.</p>
+  </div>
+
+  <div class="schritt">
+    <div class="nr">◆ 05</div>
+    <h2>Und dann?</h2>
+    <p>Im Hauptmenü „Neue Kampagne“ wählen. Die Einführung führt dich in sechs Aufträgen durch Basis, Reise und Einsatz. Alles Weitere steht im <a href="handbuch.html">Handbuch</a>.</p>
+    <p class="hinweis">Weitere Anleitungen mit Bildschirmfotos: <a href="https://www.pctipp.ch/praxis/windows/windows-programm-trotzdem-ausfuehren-2006472.html">PCtipp</a>, <a href="https://www.asus.com/de/support/faq/1053651/">ASUS-FAQ</a>, <a href="https://tippsling.de/windows-11-10-datei-sperre-blockierung-aufheben-so-gehts/">tippsling (Zulassen-Häkchen)</a>, <a href="https://support.microsoft.com/de-DE/Windows/Security/threat-malware-protection/smart-app-control-frequently-asked-questions">Microsoft (App-Steuerung)</a>.</p>
+  </div>
+
+  <p><a href="index.html">← Zur Startseite</a></p>
+</div>
+</body>
+</html>

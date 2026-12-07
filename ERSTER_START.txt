@@ -1,0 +1,21 @@
+STERNENBUERGERCHEN - ERSTER START
+=================================
+
+Das Spiel ist nicht digital signiert. Windows warnt deshalb beim ersten Start.
+Das ist normal. Anleitung mit Bildern: erststart.html (Doppelklick).
+
+1. ZIP VOR dem Entpacken freigeben
+   Rechtsklick auf die ZIP > Eigenschaften > unten Haekchen "Zulassen" > OK.
+   Erst danach entpacken.
+
+2. Sternenbuergerchen_rel.exe doppelklicken.
+   Die .pck- und .dll-Dateien muessen im selben Ordner bleiben.
+
+3. Blauer Kasten "Der Computer wurde durch Windows geschuetzt"?
+   Auf "Weitere Informationen" klicken, dann "Trotzdem ausfuehren".
+   Nur beim ersten Start noetig.
+
+4. Windows 11 mit "Intelligente App-Steuerung": Dort gibt es keinen
+   "Trotzdem ausfuehren"-Knopf. Details in erststart.html.
+
+Handbuch: index.html bzw. handbuch.html

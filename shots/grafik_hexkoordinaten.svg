@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img"><title>Kartenformat hex_axial_v1: Koordinaten und Nachbarn</title>
+<rect width="1200" height="520" fill="#08141b"/>
+<text x="40" y="52" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="30" fill="#e6ede9" text-anchor="start" font-weight="600">Kartenformat hex_axial_v1</text>
+<text x="40" y="82" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">Alle Karten in maps/ sind JSON mit Hexfeldern (q, r).</text>
+<polygon points="375.0,274.0 375.0,326.0 330.0,352.0 285.0,326.0 285.0,274.0 330.0,248.0" fill="#132b35" stroke="#e8b469" stroke-width="2"/>
+<text x="330.0" y="306.0" font-family="Consolas, 'Cascadia Mono', monospace" font-size="17" fill="#e8b469" text-anchor="middle" font-weight="normal">0,0</text>
+<polygon points="465.1,274.0 465.1,326.0 420.1,352.0 375.0,326.0 375.0,274.0 420.1,248.0" fill="#0f222b" stroke="#6dc9ce" stroke-width="2"/>
+<text x="420.0666419935816" y="306.0" font-family="Consolas, 'Cascadia Mono', monospace" font-size="17" fill="#e6ede9" text-anchor="middle" font-weight="normal">1,0</text>
+<polygon points="420.1,196.0 420.1,248.0 375.0,274.0 330.0,248.0 330.0,196.0 375.0,170.0" fill="#0f222b" stroke="#6dc9ce" stroke-width="2"/>
+<text x="375.0333209967908" y="228.0" font-family="Consolas, 'Cascadia Mono', monospace" font-size="17" fill="#e6ede9" text-anchor="middle" font-weight="normal">1,-1</text>
+<polygon points="330.0,196.0 330.0,248.0 285.0,274.0 239.9,248.0 239.9,196.0 285.0,170.0" fill="#0f222b" stroke="#6dc9ce" stroke-width="2"/>
+<text x="284.9666790032092" y="228.0" font-family="Consolas, 'Cascadia Mono', monospace" font-size="17" fill="#e6ede9" text-anchor="middle" font-weight="normal">0,-1</text>
+<polygon points="285.0,274.0 285.0,326.0 239.9,352.0 194.9,326.0 194.9,274.0 239.9,248.0" fill="#0f222b" stroke="#6dc9ce" stroke-width="2"/>
+<text x="239.9333580064184" y="306.0" font-family="Consolas, 'Cascadia Mono', monospace" font-size="17" fill="#e6ede9" text-anchor="middle" font-weight="normal">-1,0</text>
+<polygon points="330.0,352.0 330.0,404.0 285.0,430.0 239.9,404.0 239.9,352.0 285.0,326.0" fill="#0f222b" stroke="#6dc9ce" stroke-width="2"/>
+<text x="284.9666790032092" y="384.0" font-family="Consolas, 'Cascadia Mono', monospace" font-size="17" fill="#e6ede9" text-anchor="middle" font-weight="normal">-1,1</text>
+<polygon points="420.1,352.0 420.1,404.0 375.0,430.0 330.0,404.0 330.0,352.0 375.0,326.0" fill="#0f222b" stroke="#6dc9ce" stroke-width="2"/>
+<text x="375.0333209967908" y="384.0" font-family="Consolas, 'Cascadia Mono', monospace" font-size="17" fill="#e6ede9" text-anchor="middle" font-weight="normal">0,1</text>
+<text x="640" y="170.0" font-family="Consolas, 'Cascadia Mono', monospace" font-size="17" fill="#e6ede9" text-anchor="start" font-weight="normal">Lage:  x = q + 0,5·r   ·   z = √3/2 · r</text>
+<text x="640" y="202.3" font-family="Consolas, 'Cascadia Mono', monospace" font-size="17" fill="#e6ede9" text-anchor="start" font-weight="normal">Nachbarn: (1,0) (1,−1) (0,−1) (−1,0) (−1,1) (0,1)</text>
+<text x="640" y="234.6" font-family="Consolas, 'Cascadia Mono', monospace" font-size="17" fill="#e6ede9" text-anchor="start" font-weight="normal">Abstand = max(|dq|, |dr|, |dq+dr|)</text>
+<text x="640" y="266.9" font-family="Consolas, 'Cascadia Mono', monospace" font-size="17" fill="#e6ede9" text-anchor="start" font-weight="normal">ein Schritt ≈ 71,55 Welteinheiten</text>
+<text x="640" y="370.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Felder im JSON: grid_topology, grid_size, tiles, markers,</text>
+<text x="640" y="390.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">patrol_paths, enemy_team_configs, terrain_height_rules …</text>
+<text x="640" y="410.5" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Ohne grid_topology gilt das Altformat square8.</text>
+</svg>

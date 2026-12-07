@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img"><title>Raumkampf: erste Begegnung bei Fernwacht</title>
+<rect width="1200" height="430" fill="#08141b"/>
+<text x="40" y="52" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="30" fill="#e6ede9" text-anchor="start" font-weight="600">Raumkampf: erste Begegnung</text>
+<text x="40" y="82" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">Auftrag 5 bei Fernwacht: ein feindlicher Pallasch greift einen neutralen Sturmvogel an.</text>
+<rect x="40" y="120" width="330" height="170" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="40" y="120" width="5" height="170" fill="#6dc9ce"/>
+<text x="58" y="150" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">Eigenes Schiff</text>
+<text x="58" y="174.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Rumpf 100 + Schild</text>
+<text x="58" y="194.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Pallasch 48 · Sturmvogel 24</text>
+<text x="58" y="214.5" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Genauigkeit 0,6</text>
+<rect x="830" y="120" width="330" height="170" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="830" y="120" width="5" height="170" fill="#e07a6a"/>
+<text x="848" y="150" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">Feindlicher Pallasch</text>
+<text x="848" y="174.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Rumpf 100 + Schild 48</text>
+<text x="848" y="194.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Genauigkeit 0,5</text>
+<rect x="435" y="120" width="330" height="170" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="435" y="120" width="5" height="170" fill="#e8b469"/>
+<text x="453" y="150" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">Aktionen</text>
+<text x="453" y="174.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">angreifen</text>
+<text x="453" y="194.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">retten (Sturmvogel)</text>
+<text x="453" y="214.5" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">zurückziehen</text>
+<line x1="372" y1="205" x2="431" y2="205" stroke="#6dc9ce" stroke-width="2.5"/>
+<polygon points="431,205 420.9,209.3 420.9,200.7" fill="#6dc9ce"/>
+<line x1="826" y1="205" x2="769" y2="205" stroke="#e07a6a" stroke-width="2.5"/>
+<polygon points="769,205 779.1,200.7 779.1,209.3" fill="#e07a6a"/>
+<text x="40" y="345.0" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">Waffen: Panther S3 (Schaden 4 · 2,5 Schuss/s · Reichweite 10) · Badger S2 (3 · 2,8/s · 9).</text>
+<text x="40" y="366.6" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">Eine Schusslinie trifft das erste Schiff auf der Linie.</text>
+</svg>

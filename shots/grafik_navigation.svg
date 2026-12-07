@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img"><title>Native Navigation: C++-Erweiterung mit GDScript-Rückfall</title>
+<rect width="1200" height="430" fill="#08141b"/>
+<text x="40" y="52" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="30" fill="#e6ede9" text-anchor="start" font-weight="600">Native Navigation</text>
+<text x="40" y="82" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">Eine DLL für Windows x64; fehlt sie, läuft der GDScript-Referenzpfad.</text>
+<rect x="40" y="150" width="300" height="150" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="40" y="150" width="5" height="150" fill="#e8b469"/>
+<text x="58" y="180" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">SimulationRoot</text>
+<text x="58" y="204.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">native_navigation_enabled</text>
+<text x="58" y="224.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">= true (Standard)</text>
+<rect x="450" y="110" width="330" height="150" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="450" y="110" width="5" height="150" fill="#8fd18b"/>
+<text x="468" y="140" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">native_navigation.dll</text>
+<text x="468" y="164.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">A*, HPA-Portale, Kostenkarten</text>
+<text x="468" y="184.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">regionale Hexsuche</text>
+<text x="468" y="204.5" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Sichtkern für Hex-Strahlen</text>
+<rect x="450" y="280" width="330" height="110" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="450" y="280" width="5" height="110" fill="#6dc9ce"/>
+<text x="468" y="310" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">GDScript-Referenzpfad</text>
+<text x="468" y="334.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">wenn die DLL fehlt</text>
+<text x="468" y="354.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">immer: square8, Wandsegmente</text>
+<line x1="342" y1="210" x2="446" y2="185" stroke="#8fd18b" stroke-width="2.5"/>
+<polygon points="446,185 437.2,191.5 435.1,183.2" fill="#8fd18b"/>
+<line x1="342" y1="240" x2="446" y2="330" stroke="#6dc9ce" stroke-width="2" stroke-dasharray="6 5"/>
+<polygon points="446,330 435.5,326.6 441.1,320.1" fill="#6dc9ce"/>
+<rect x="880" y="150" width="280" height="150" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="880" y="150" width="5" height="150" fill="#2d4651"/>
+<text x="898" y="180" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">Grenzen</text>
+<text x="898" y="204.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Koordinaten ±1.000.000</text>
+<text x="898" y="224.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Clearance-Radius 64</text>
+<text x="898" y="244.5" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">HPA-Cache 64 Einträge</text>
+<text x="898" y="264.75" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Sicht bis 65.536 Schritte</text>
+</svg>

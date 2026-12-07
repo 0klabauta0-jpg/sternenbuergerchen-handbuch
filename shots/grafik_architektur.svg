@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img"><title>Architektur: Eingabe und UI senden Commands an SimulationRoot</title>
+<rect width="1200" height="560" fill="#08141b"/>
+<text x="40" y="52" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="30" fill="#e6ede9" text-anchor="start" font-weight="600">Architektur</text>
+<text x="40" y="82" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">Simulation, Darstellung und UI sind strikt getrennt.</text>
+<rect x="40" y="200" width="250" height="130" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="40" y="200" width="5" height="130" fill="#6dc9ce"/>
+<text x="58" y="230" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">Eingabe / UI</text>
+<text x="58" y="254.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">HUD, Menüs, Editor</text>
+<text x="58" y="274.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">lesen State, senden</text>
+<text x="58" y="294.5" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Commands</text>
+<rect x="400" y="170" width="330" height="190" rx="6" fill="#132b35" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="400" y="170" width="5" height="190" fill="#e8b469"/>
+<text x="418" y="200" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="22" fill="#e6ede9" text-anchor="start" font-weight="600">SimulationRoot</text>
+<text x="418" y="224.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">einzige Gameplay-Wahrheit</text>
+<text x="418" y="244.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Command Queue in</text>
+<text x="418" y="264.5" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">_physics_process()</text>
+<text x="418" y="284.75" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Zufallsstrom, Peer-Rechte</text>
+<line x1="292" y1="265" x2="396" y2="265" stroke="#6dc9ce" stroke-width="3"/>
+<polygon points="396,265 385.9,269.3 385.9,260.7" fill="#6dc9ce"/>
+<text x="344" y="255" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#6dc9ce" text-anchor="middle" font-weight="normal">Command</text>
+<rect x="850" y="110" width="310" height="95" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="850" y="110" width="5" height="95" fill="#8fd18b"/>
+<text x="868" y="140" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">EventRouter</text>
+<text x="868" y="164.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Signale → HUD, Visuals, Audio</text>
+<line x1="732" y1="265" x2="846" y2="157" stroke="#8fd18b" stroke-width="2"/>
+<polygon points="846,157 841.6,167.1 835.7,160.9" fill="#8fd18b"/>
+<rect x="850" y="240" width="310" height="95" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="850" y="240" width="5" height="95" fill="#8fd18b"/>
+<text x="868" y="270" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">Registries</text>
+<text x="868" y="294.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Lookup: Units, FTL, Terrain</text>
+<line x1="732" y1="265" x2="846" y2="287" stroke="#8fd18b" stroke-width="2"/>
+<polygon points="846,287 835.2,289.3 836.9,280.9" fill="#8fd18b"/>
+<rect x="850" y="370" width="310" height="95" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="850" y="370" width="5" height="95" fill="#8fd18b"/>
+<text x="868" y="400" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">Snapshots</text>
+<text x="868" y="424.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">→ Mehrspieler-Clients</text>
+<line x1="732" y1="265" x2="846" y2="417" stroke="#8fd18b" stroke-width="2"/>
+<polygon points="846,417 836.5,411.5 843.3,406.3" fill="#8fd18b"/>
+<rect x="400" y="400" width="330" height="110" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="400" y="400" width="5" height="110" fill="#6dc9ce"/>
+<text x="418" y="430" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">UpdateManager</text>
+<text x="418" y="454.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Dirty-Queues für KI und HUD</text>
+<text x="418" y="474.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">höchstens 20 Knoten je Frame</text>
+<line x1="565" y1="362" x2="565" y2="396" stroke="#2d4651" stroke-width="2"/>
+<polygon points="565,396 560.7,385.9 569.3,385.9" fill="#2d4651"/>
+<path d="M 1005 207 C 1005 160, 165 140, 165 196" fill="none" stroke="#8fd18b" stroke-width="2" stroke-dasharray="6 6"/>
+<polygon points="165,198 158,185 172,185" fill="#8fd18b"/>
+<text x="585" y="148" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#8fd18b" text-anchor="middle" font-weight="normal">Signale zurück an die Anzeige (nie eine zweite Wahrheit)</text>
+</svg>

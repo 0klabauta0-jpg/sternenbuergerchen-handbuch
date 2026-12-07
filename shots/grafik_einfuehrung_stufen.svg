@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img"><title>Einführung: was nach jedem der sechs geführten Aufträge dazukommt</title>
+<rect width="1200" height="560" fill="#08141b"/>
+<text x="40" y="52" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="30" fill="#e6ede9" text-anchor="start" font-weight="600">Einführung: sechs Aufträge, sechs Wachstumsschritte</text>
+<text x="40" y="82" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">Mit jedem Auftrag kommt etwas dazu, das den nächsten möglich macht.</text>
+<rect x="40" y="330" width="170" height="160" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="40" y="330" width="170" height="5" fill="#6dc9ce"/>
+<text x="125.0" y="364" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="middle" font-weight="600">Auftrag 1</text>
+<text x="125.0" y="392.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="middle" font-weight="normal">150 Cr</text>
+<text x="125.0" y="412.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="middle" font-weight="normal">Blaupause</text>
+<text x="125.0" y="432.5" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="middle" font-weight="normal">leichte Rüstung</text>
+<line x1="212" y1="470" x2="229" y2="470" stroke="#e8b469" stroke-width="2"/>
+<polygon points="229,470 218.9,474.3 218.9,465.7" fill="#e8b469"/>
+<rect x="231" y="290" width="170" height="200" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="231" y="290" width="170" height="5" fill="#6dc9ce"/>
+<text x="316.0" y="324" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="middle" font-weight="600">Auftrag 2</text>
+<text x="316.0" y="352.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="middle" font-weight="normal">Robin Seidel</text>
+<text x="316.0" y="372.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="middle" font-weight="normal">(3. Person)</text>
+<text x="316.0" y="392.5" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="middle" font-weight="normal">C-Benit-Kiste</text>
+<line x1="403" y1="470" x2="420" y2="470" stroke="#e8b469" stroke-width="2"/>
+<polygon points="420,470 409.9,474.3 409.9,465.7" fill="#e8b469"/>
+<rect x="422" y="250" width="170" height="240" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="422" y="250" width="170" height="5" fill="#6dc9ce"/>
+<text x="507.0" y="284" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="middle" font-weight="600">Auftrag 3</text>
+<text x="507.0" y="312.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="middle" font-weight="normal">Blaupause</text>
+<text x="507.0" y="332.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="middle" font-weight="normal">Bergbauwerkzeug</text>
+<line x1="594" y1="470" x2="611" y2="470" stroke="#e8b469" stroke-width="2"/>
+<polygon points="611,470 600.9,474.3 600.9,465.7" fill="#e8b469"/>
+<rect x="613" y="210" width="170" height="280" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="613" y="210" width="170" height="5" fill="#6dc9ce"/>
+<text x="698.0" y="244" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="middle" font-weight="600">Auftrag 4</text>
+<text x="698.0" y="272.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="middle" font-weight="normal">250 Cr</text>
+<text x="698.0" y="292.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="middle" font-weight="normal">Blaupause</text>
+<text x="698.0" y="312.5" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="middle" font-weight="normal">Sturmgewehr</text>
+<line x1="785" y1="470" x2="802" y2="470" stroke="#e8b469" stroke-width="2"/>
+<polygon points="802,470 791.9,474.3 791.9,465.7" fill="#e8b469"/>
+<rect x="804" y="170" width="170" height="320" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="804" y="170" width="170" height="5" fill="#8fd18b"/>
+<text x="889.0" y="204" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="middle" font-weight="600">Auftrag 5</text>
+<text x="889.0" y="232.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="middle" font-weight="normal">Mika Brandt</text>
+<text x="889.0" y="252.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="middle" font-weight="normal">mit Sturmvogel</text>
+<text x="889.0" y="272.5" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="middle" font-weight="normal">(2. Schiff)</text>
+<line x1="976" y1="470" x2="993" y2="470" stroke="#e8b469" stroke-width="2"/>
+<polygon points="993,470 982.9,474.3 982.9,465.7" fill="#e8b469"/>
+<rect x="995" y="130" width="170" height="360" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="995" y="130" width="170" height="5" fill="#6dc9ce"/>
+<text x="1080.0" y="164" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="middle" font-weight="600">Auftrag 6</text>
+<text x="1080.0" y="192.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="middle" font-weight="normal">200 Cr</text>
+<text x="1080.0" y="212.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="middle" font-weight="normal">Ende der</text>
+<text x="1080.0" y="232.5" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="middle" font-weight="normal">Führung</text>
+<text x="40" y="530" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">Danach wächst die Truppe über Anwerbung und Schiffskauf auf Polisa.</text>
+</svg>

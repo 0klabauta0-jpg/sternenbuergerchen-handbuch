@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img"><title>Ordnerstruktur des Projekts</title>
+<rect width="1200" height="600" fill="#08141b"/>
+<text x="40" y="52" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="30" fill="#e6ede9" text-anchor="start" font-weight="600">Ordner und Skripte</text>
+<text x="40" y="82" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">Wo was liegt.</text>
+<rect x="40" y="110" width="360" height="450" rx="8" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="40" y="110" width="360" height="5" fill="#e8b469"/>
+<text x="60" y="148" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="22" fill="#e6ede9" text-anchor="start" font-weight="600">scripts/</text>
+<text x="64" y="185" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" fill="#e8b469" text-anchor="start" font-weight="normal">core/</text>
+<text x="230" y="185" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Kern mit Autorität</text>
+<text x="64" y="230" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" fill="#e8b469" text-anchor="start" font-weight="normal">mission/</text>
+<text x="230" y="230" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Verträge, Adapter</text>
+<text x="64" y="275" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" fill="#e8b469" text-anchor="start" font-weight="normal">tactical/</text>
+<text x="230" y="275" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Resolver für Trupps</text>
+<text x="64" y="320" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" fill="#e8b469" text-anchor="start" font-weight="normal">meta/</text>
+<text x="230" y="320" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Basis, Kampagne</text>
+<text x="64" y="365" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" fill="#e8b469" text-anchor="start" font-weight="normal">ui/</text>
+<text x="230" y="365" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Menüs, HUD</text>
+<text x="64" y="410" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" fill="#e8b469" text-anchor="start" font-weight="normal">multiplayer/</text>
+<text x="230" y="410" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Sitzung, Welt</text>
+<text x="64" y="455" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" fill="#e8b469" text-anchor="start" font-weight="normal">editor/</text>
+<text x="230" y="455" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Karteneditor</text>
+<text x="64" y="500" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" fill="#e8b469" text-anchor="start" font-weight="normal">tests/</text>
+<text x="230" y="500" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Verifier (+ Altbestand)</text>
+<rect x="420" y="110" width="360" height="450" rx="8" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="420" y="110" width="360" height="5" fill="#6dc9ce"/>
+<text x="440" y="148" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="22" fill="#e6ede9" text-anchor="start" font-weight="600">Inhalte</text>
+<text x="444" y="185" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" fill="#6dc9ce" text-anchor="start" font-weight="normal">data/</text>
+<text x="610" y="185" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">JSON-Kataloge</text>
+<text x="444" y="230" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" fill="#6dc9ce" text-anchor="start" font-weight="normal">maps/</text>
+<text x="610" y="230" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Karten als JSON</text>
+<text x="444" y="275" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" fill="#6dc9ce" text-anchor="start" font-weight="normal">scenes/</text>
+<text x="610" y="275" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Szenen</text>
+<text x="444" y="320" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" fill="#6dc9ce" text-anchor="start" font-weight="normal">Assets/, art/</text>
+<text x="610" y="320" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Modelle, Grafik</text>
+<text x="444" y="365" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" fill="#6dc9ce" text-anchor="start" font-weight="normal">native/</text>
+<text x="610" y="365" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">C++-Navigation</text>
+<rect x="800" y="110" width="360" height="450" rx="8" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="800" y="110" width="360" height="5" fill="#8fd18b"/>
+<text x="820" y="148" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="22" fill="#e6ede9" text-anchor="start" font-weight="600">Werkzeuge &amp; Doku</text>
+<text x="824" y="185" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" fill="#8fd18b" text-anchor="start" font-weight="normal">tools/</text>
+<text x="990" y="185" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Python, Blender</text>
+<text x="824" y="230" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" fill="#8fd18b" text-anchor="start" font-weight="normal">scripts/tools/</text>
+<text x="990" y="230" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Export, Aufnahme</text>
+<text x="824" y="275" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" fill="#8fd18b" text-anchor="start" font-weight="normal">docs/dev/</text>
+<text x="990" y="275" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Verträge</text>
+<text x="824" y="320" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" fill="#8fd18b" text-anchor="start" font-weight="normal">docs/tasks/</text>
+<text x="990" y="320" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Aufgaben</text>
+<text x="824" y="365" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" fill="#8fd18b" text-anchor="start" font-weight="normal">docs/handbook/</text>
+<text x="990" y="365" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">dieses Handbuch</text>
+</svg>

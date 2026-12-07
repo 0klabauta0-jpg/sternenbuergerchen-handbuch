@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img"><title>Starten, Exportieren, Testen</title>
+<rect width="1200" height="380" fill="#08141b"/>
+<text x="40" y="52" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="30" fill="#e6ede9" text-anchor="start" font-weight="600">Starten, Exportieren, Testen</text>
+<text x="40" y="82" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">Vom Quellstand bis zur EXE; Verifier prüfen jede Änderung.</text>
+<rect x="40" y="120" width="205" height="170" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="40" y="120" width="5" height="170" fill="#6dc9ce"/>
+<text x="58" y="150" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">Quellstand</text>
+<text x="58" y="174.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">git, Godot 4.6.2</text>
+<text x="58" y="194.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">--path .</text>
+<line x1="247" y1="205" x2="271" y2="205" stroke="#6dc9ce" stroke-width="2.5"/>
+<polygon points="271,205 260.9,209.3 260.9,200.7" fill="#6dc9ce"/>
+<rect x="273" y="120" width="205" height="170" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="273" y="120" width="5" height="170" fill="#e8b469"/>
+<text x="291" y="150" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">Verifier</text>
+<text x="291" y="174.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">--headless -s</text>
+<text x="291" y="194.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">scripts/tests/…</text>
+<text x="291" y="214.5" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Ergebnis N/0</text>
+<line x1="480" y1="205" x2="504" y2="205" stroke="#e8b469" stroke-width="2.5"/>
+<polygon points="504,205 493.9,209.3 493.9,200.7" fill="#e8b469"/>
+<rect x="506" y="120" width="205" height="170" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="506" y="120" width="5" height="170" fill="#e8b469"/>
+<text x="524" y="150" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">Bildbeleg</text>
+<text x="524" y="174.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">ohne --headless</text>
+<text x="524" y="194.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Vulkan, 1920×1080</text>
+<line x1="713" y1="205" x2="737" y2="205" stroke="#e8b469" stroke-width="2.5"/>
+<polygon points="737,205 726.9,209.3 726.9,200.7" fill="#e8b469"/>
+<rect x="739" y="120" width="205" height="170" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="739" y="120" width="5" height="170" fill="#8fd18b"/>
+<text x="757" y="150" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">Export</text>
+<text x="757" y="174.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">export_runtime_</text>
+<text x="757" y="194.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">release.ps1</text>
+<text x="757" y="214.5" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">nur sauberer Stand</text>
+<line x1="946" y1="205" x2="970" y2="205" stroke="#8fd18b" stroke-width="2.5"/>
+<polygon points="970,205 959.9,209.3 959.9,200.7" fill="#8fd18b"/>
+<rect x="972" y="120" width="205" height="170" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="972" y="120" width="5" height="170" fill="#8fd18b"/>
+<text x="990" y="150" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">Start-Prüfung</text>
+<text x="990" y="174.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">release_runtime_</text>
+<text x="990" y="194.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">start_check.ps1</text>
+<text x="990" y="214.5" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">EXE + PCK + DLLs</text>
+<text x="40" y="335" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">Ein Verifierlauf gilt nur mit Exit 0, Ergebniszeile und ohne SCRIPT ERROR in der Ausgabe.</text>
+</svg>

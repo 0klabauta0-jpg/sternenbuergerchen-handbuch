@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img"><title>Wie ein Treffer entsteht: Bedingungen, Trefferchance, Wurf, Schaden</title>
+<rect width="1200" height="640" fill="#08141b"/>
+<text x="40" y="52" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="30" fill="#e6ede9" text-anchor="start" font-weight="600">Wie ein Treffer entsteht</text>
+<text x="40" y="82" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">Das Gefecht entscheidet jeden 3. Tick. Zahlen statt Ballistik.</text>
+<rect x="40" y="115" width="260" height="250" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="40" y="115" width="5" height="250" fill="#6dc9ce"/>
+<text x="58" y="145" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">1  Darf geschossen werden?</text>
+<text x="58" y="169.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Kontakt erkannt</text>
+<text x="58" y="189.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Feuerregel erlaubt</text>
+<text x="58" y="209.5" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Waffe bereit</text>
+<text x="58" y="229.75" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">freie Sichtlinie</text>
+<text x="58" y="250.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Ziel in Reichweite</text>
+<rect x="340" y="115" width="420" height="250" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="340" y="115" width="5" height="250" fill="#e8b469"/>
+<text x="358" y="145" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">2  Trefferchance</text>
+<text x="358" y="169.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Basis der Waffe (Sturmgewehr 0,45)</text>
+<text x="358" y="189.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">× Trefferfaktor (0,5 + Treffsicherheit)</text>
+<text x="358" y="209.5" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">+ Höhe: +0,10 je Stufe Vorteil</text>
+<text x="358" y="229.75" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">+ Flanke +0,20 · Entfernungszone</text>
+<text x="358" y="250.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">− Deckung des Ziels (bis −0,35 × 80 %)</text>
+<text x="358" y="270.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">− eigene Unterdrückung · Bewegung</text>
+<text x="358" y="290.5" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">→ begrenzt auf 5 – 95 %</text>
+<rect x="800" y="115" width="360" height="250" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="800" y="115" width="5" height="250" fill="#e07a6a"/>
+<text x="818" y="145" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">3  Wurf und Schaden</text>
+<text x="818" y="169.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Wurf aus dem Zufallsstrom</text>
+<text x="818" y="189.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">der Simulation (reproduzierbar)</text>
+<text x="818" y="209.5" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Treffer, wenn Wurf &lt; Chance</text>
+<text x="818" y="229.75" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Schaden = Grundschaden</text>
+<text x="818" y="250.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">  × Flanke 1,3 − Deckung</text>
+<text x="818" y="270.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">  × Schadensfaktor des Ziels</text>
+<line x1="302" y1="240" x2="336" y2="240" stroke="#6dc9ce" stroke-width="2.5"/>
+<polygon points="336,240 325.9,244.3 325.9,235.7" fill="#6dc9ce"/>
+<line x1="762" y1="240" x2="796" y2="240" stroke="#6dc9ce" stroke-width="2.5"/>
+<polygon points="796,240 785.9,244.3 785.9,235.7" fill="#6dc9ce"/>
+<text x="40" y="410" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="20" fill="#e6ede9" text-anchor="start" font-weight="600">Rechenbeispiel</text>
+<text x="40" y="440.0" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">Sturmgewehr, Treffsicherheit 0,6, Schütze steht, Ziel in 10 Feldern mit Deckung 40:</text>
+<text x="40" y="461.6" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">0,45 × 1,1 = 0,495  +0,05 (mittlere Zone)  −0,14 (Deckung)  =  40,5 % Trefferchance</text>
+<text x="40" y="483.2" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">Schaden: 40 × (1 − 0,08) = 36,8  →  37 von 100 Lebenspunkten</text>
+<text x="40" y="560" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="20" fill="#e6ede9" text-anchor="start" font-weight="600">Unterdrückung</text>
+<rect x="220" y="540" width="300" height="30" rx="4" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="220" y="540" width="99" height="30" rx="4" fill="#e8b469" opacity="0.85"/>
+<text x="220" y="532" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#e6ede9" text-anchor="start" font-weight="600">Unter Feuer (ab 1,0)</text>
+<rect x="540" y="540" width="300" height="30" rx="4" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="540" y="540" width="198" height="30" rx="4" fill="#e39a62" opacity="0.85"/>
+<text x="540" y="532" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#e6ede9" text-anchor="start" font-weight="600">Niedergehalten (ab 2,5)</text>
+<rect x="860" y="540" width="300" height="30" rx="4" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="860" y="540" width="300" height="30" rx="4" fill="#e07a6a" opacity="0.85"/>
+<text x="860" y="532" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#e6ede9" text-anchor="start" font-weight="600">Festgenagelt (ab 4,0)</text>
+<text x="220" y="600" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Mehr Druck = schlechter treffen, langsamer, niedriger Feuertakt; Festgenagelt unterbricht den Plan.</text>
+</svg>

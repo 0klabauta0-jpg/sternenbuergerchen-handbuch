@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img"><title>Verwundung und Tod: Ablauf im Einsatz und danach</title>
+<rect width="1200" height="560" fill="#08141b"/>
+<text x="40" y="52" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="30" fill="#e6ede9" text-anchor="start" font-weight="600">Verwundung, Rettung, Tod</text>
+<text x="40" y="82" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">Im Einsatz läuft die Zeit; Verbluten wird gestaffelt gewürfelt.</text>
+<rect x="40" y="115" width="250" height="150" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="40" y="115" width="5" height="150" fill="#e07a6a"/>
+<text x="58" y="145" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">0 Lebenspunkte</text>
+<text x="58" y="169.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Person liegt am Boden</text>
+<text x="58" y="189.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Truppkarte gedimmt</text>
+<rect x="330" y="115" width="280" height="150" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="330" y="115" width="5" height="150" fill="#8fd18b"/>
+<text x="348" y="145" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">Sanitäter hilft</text>
+<text x="348" y="169.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">heilt 35 LP</text>
+<text x="348" y="189.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">60 s: aufrichten möglich</text>
+<text x="348" y="209.5" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">danach kritisch</text>
+<rect x="650" y="115" width="510" height="150" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="650" y="115" width="5" height="150" fill="#e07a6a"/>
+<text x="668" y="145" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">Verbluten (gewürfelt)</text>
+<rect x="670" y="185" width="105" height="60" rx="4" fill="#132b35" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="670" y="242" width="105" height="3" fill="#e07a6a" opacity="0.55"/>
+<text x="722" y="207" font-family="Consolas, 'Cascadia Mono', monospace" font-size="15" fill="#e6ede9" text-anchor="middle" font-weight="normal">180 s</text>
+<text x="722" y="236" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#e6ede9" text-anchor="middle" font-weight="600">5 %</text>
+<rect x="790" y="185" width="105" height="60" rx="4" fill="#132b35" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="790" y="230" width="105" height="15" fill="#e07a6a" opacity="0.55"/>
+<text x="842" y="207" font-family="Consolas, 'Cascadia Mono', monospace" font-size="15" fill="#e6ede9" text-anchor="middle" font-weight="normal">300 s</text>
+<text x="842" y="236" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#e6ede9" text-anchor="middle" font-weight="600">25 %</text>
+<rect x="910" y="185" width="105" height="60" rx="4" fill="#132b35" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="910" y="215" width="105" height="30" fill="#e07a6a" opacity="0.55"/>
+<text x="962" y="207" font-family="Consolas, 'Cascadia Mono', monospace" font-size="15" fill="#e6ede9" text-anchor="middle" font-weight="normal">360 s</text>
+<text x="962" y="236" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#e6ede9" text-anchor="middle" font-weight="600">50 %</text>
+<rect x="1030" y="185" width="105" height="60" rx="4" fill="#132b35" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="1030" y="185" width="105" height="60" fill="#e07a6a" opacity="0.55"/>
+<text x="1082" y="207" font-family="Consolas, 'Cascadia Mono', monospace" font-size="15" fill="#e6ede9" text-anchor="middle" font-weight="normal">390 s</text>
+<text x="1082" y="236" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#e6ede9" text-anchor="middle" font-weight="600">100 %</text>
+<line x1="292" y1="190" x2="326" y2="190" stroke="#6dc9ce" stroke-width="2.5"/>
+<polygon points="326,190 315.9,194.3 315.9,185.7" fill="#6dc9ce"/>
+<line x1="612" y1="190" x2="646" y2="190" stroke="#e07a6a" stroke-width="2.5"/>
+<polygon points="646,190 635.9,194.3 635.9,185.7" fill="#e07a6a"/>
+<text x="40" y="320" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="21" fill="#e6ede9" text-anchor="start" font-weight="600">Nach dem Einsatz (Kampagne)</text>
+<rect x="40" y="340" width="270" height="110" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="40" y="340" width="5" height="110" fill="#e8b469"/>
+<text x="58" y="370" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">leicht · 3 min</text>
+<text x="58" y="394.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">aufgerichtet</text>
+<text x="58" y="414.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Einsatzsperre bis geheilt</text>
+<rect x="330" y="340" width="270" height="110" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="330" y="340" width="5" height="110" fill="#e39a62"/>
+<text x="348" y="370" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">mittel · 15 min</text>
+<text x="348" y="394.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">am Boden gerettet</text>
+<text x="348" y="414.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Einsatzsperre bis geheilt</text>
+<rect x="620" y="340" width="270" height="110" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="620" y="340" width="5" height="110" fill="#e07a6a"/>
+<text x="638" y="370" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">schwer · 40 min</text>
+<text x="638" y="394.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">kritisch gerettet</text>
+<text x="638" y="414.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Einsatzsperre bis geheilt</text>
+<rect x="920" y="340" width="240" height="110" rx="6" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="920" y="340" width="5" height="110" fill="#e07a6a"/>
+<text x="938" y="370" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#e6ede9" text-anchor="start" font-weight="600">Zurückgelassen</text>
+<text x="938" y="394.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">wer nicht an Bord ist</text>
+<text x="938" y="414.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">oder &gt; 180 vom Schiff liegt</text>
+<text x="40" y="490.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Geschützt (sterben nie): Piloten, Robin Seidel, Mika Brandt, der Polisa-Anwerber.</text>
+<text x="40" y="510.25" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Wiederkehr: bei „Respawns je Person“ &gt; 0 nach 60 min auf Polisa, jeder weitere Tod +30 min.</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img"><title>Performance-Budgets im Überblick</title>
+<rect width="1200" height="520" fill="#08141b"/>
+<text x="40" y="52" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="30" fill="#e6ede9" text-anchor="start" font-weight="600">Performance-Budgets</text>
+<text x="40" y="82" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">Grenzwerte aus data/performance_budget_contract.json.</text>
+<rect x="40" y="115" width="212" height="170" rx="8" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="40" y="115" width="212" height="5" fill="#6dc9ce"/>
+<text x="56" y="153" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#a3b6bb" text-anchor="start" font-weight="normal">Frame-Script</text>
+<text x="56" y="203" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="22" fill="#e6ede9" text-anchor="start" font-weight="600">p95 ≤ 8 ms</text>
+<text x="56" y="237" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">p99 ≤ 16,7 ms</text>
+<rect x="268" y="115" width="212" height="170" rx="8" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="268" y="115" width="212" height="5" fill="#6dc9ce"/>
+<text x="284" y="153" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#a3b6bb" text-anchor="start" font-weight="normal">Sim-/Kampf-Tick</text>
+<text x="284" y="203" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="22" fill="#e6ede9" text-anchor="start" font-weight="600">p99 ≤ 8 ms</text>
+<text x="284" y="237" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal"></text>
+<rect x="496" y="115" width="212" height="170" rx="8" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="496" y="115" width="212" height="5" fill="#6dc9ce"/>
+<text x="512" y="153" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#a3b6bb" text-anchor="start" font-weight="normal">Befehl → Feedback</text>
+<text x="512" y="203" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="22" fill="#e6ede9" text-anchor="start" font-weight="600">p95 ≤ 100 ms</text>
+<text x="512" y="237" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal"></text>
+<rect x="724" y="115" width="212" height="170" rx="8" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="724" y="115" width="212" height="5" fill="#6dc9ce"/>
+<text x="740" y="153" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#a3b6bb" text-anchor="start" font-weight="normal">Sicht-Revision</text>
+<text x="740" y="203" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="22" fill="#e6ede9" text-anchor="start" font-weight="600">≤ 350 ms alt</text>
+<text x="740" y="237" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal"></text>
+<rect x="952" y="115" width="212" height="170" rx="8" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="952" y="115" width="212" height="5" fill="#e8b469"/>
+<text x="968" y="153" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#a3b6bb" text-anchor="start" font-weight="normal">Karte rendern</text>
+<text x="968" y="203" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="22" fill="#e6ede9" text-anchor="start" font-weight="600">&lt; 8 s</text>
+<text x="968" y="237" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">0 fehlende Assets</text>
+<rect x="40" y="305" width="212" height="170" rx="8" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="40" y="305" width="212" height="5" fill="#e8b469"/>
+<text x="56" y="343" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#a3b6bb" text-anchor="start" font-weight="normal">UI</text>
+<text x="56" y="393" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="22" fill="#e6ede9" text-anchor="start" font-weight="600">≤ 20.000 Knoten</text>
+<text x="56" y="427" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">≤ 4 Sprechblasen</text>
+<rect x="268" y="305" width="212" height="170" rx="8" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="268" y="305" width="212" height="5" fill="#e8b469"/>
+<text x="284" y="343" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#a3b6bb" text-anchor="start" font-weight="normal">Assets</text>
+<text x="284" y="393" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="22" fill="#e6ede9" text-anchor="start" font-weight="600">VRAM ≤ 1 GiB</text>
+<text x="284" y="427" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">GLB ≤ 20 MiB</text>
+<rect x="496" y="305" width="212" height="170" rx="8" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="496" y="305" width="212" height="5" fill="#e8b469"/>
+<text x="512" y="343" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#a3b6bb" text-anchor="start" font-weight="normal">Audio</text>
+<text x="512" y="393" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="22" fill="#e6ede9" text-anchor="start" font-weight="600">≤ 28 Player</text>
+<text x="512" y="427" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">≤ 12 Stimmen</text>
+<rect x="724" y="305" width="212" height="170" rx="8" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="724" y="305" width="212" height="5" fill="#8fd18b"/>
+<text x="740" y="343" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#a3b6bb" text-anchor="start" font-weight="normal">Snapshots</text>
+<text x="740" y="393" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="22" fill="#e6ede9" text-anchor="start" font-weight="600">JSON p99</text>
+<text x="740" y="427" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">≤ 256 KiB</text>
+<rect x="952" y="305" width="212" height="170" rx="8" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="952" y="305" width="212" height="5" fill="#8fd18b"/>
+<text x="968" y="343" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#a3b6bb" text-anchor="start" font-weight="normal">Kartengröße</text>
+<text x="968" y="393" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="22" fill="#e6ede9" text-anchor="start" font-weight="600">bis 128×128</text>
+<text x="968" y="427" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">256×256 zurück</text>
+</svg>

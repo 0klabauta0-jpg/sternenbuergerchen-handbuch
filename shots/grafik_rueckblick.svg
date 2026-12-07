@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img"><title>Rückblick: die zwei Wochen vom 23. November bis 7. Dezember 2026</title>
+<rect width="1200" height="430" fill="#08141b"/>
+<text x="40" y="52" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="30" fill="#e6ede9" text-anchor="start" font-weight="600">Zwei Wochen im Überblick</text>
+<text x="40" y="82" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">23.11. bis 07.12.2026 · rund 1.640 Commits</text>
+<line x1="60" y1="170" x2="1140" y2="170" stroke="#2d4651" stroke-width="4"/>
+<line x1="60" y1="170" x2="570" y2="170" stroke="#6dc9ce" stroke-width="6"/>
+<circle cx="60" cy="170" r="9" fill="#6dc9ce"/>
+<text x="60" y="145" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#6dc9ce" text-anchor="start" font-weight="600">Erste Woche · 23. bis 29.11. · ~600 Commits</text>
+<rect x="60" y="200" width="510" height="190" rx="8" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<text x="80" y="238.0" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#e6ede9" text-anchor="start" font-weight="normal">•  Gefecht: Munition, Verbluten, Schiffsverlust</text>
+<text x="80" y="270.0" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#e6ede9" text-anchor="start" font-weight="normal">•  Schiffe in der Luft: Luftrollen, Flugabwehr</text>
+<text x="80" y="302.0" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#e6ede9" text-anchor="start" font-weight="normal">•  Kampagne: Handel und Nebenaufträge</text>
+<text x="80" y="334.0" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#e6ede9" text-anchor="start" font-weight="normal">•  Grafik: neue Figuren und Landschaft</text>
+<text x="80" y="366.0" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#e6ede9" text-anchor="start" font-weight="normal">•  Editor-Umbau und Tests</text>
+<line x1="610" y1="170" x2="1120" y2="170" stroke="#e8b469" stroke-width="6"/>
+<circle cx="610" cy="170" r="9" fill="#e8b469"/>
+<text x="610" y="145" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#e8b469" text-anchor="start" font-weight="600">Zweite Woche · 30.11. bis 07.12. · ~1.040 Commits</text>
+<rect x="610" y="200" width="510" height="190" rx="8" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<text x="630" y="238.0" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#e6ede9" text-anchor="start" font-weight="normal">•  Neue Oberfläche und Pause</text>
+<text x="630" y="270.0" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#e6ede9" text-anchor="start" font-weight="normal">•  Führung durch die ersten Aufträge</text>
+<text x="630" y="302.0" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#e6ede9" text-anchor="start" font-weight="normal">•  Speichern im Einsatz</text>
+<text x="630" y="334.0" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#e6ede9" text-anchor="start" font-weight="normal">•  Polisa neu gebaut, Lernaufträge</text>
+<text x="630" y="366.0" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#e6ede9" text-anchor="start" font-weight="normal">•  Weltraum-Einsätze vorbereitet</text>
+<circle cx="1140" cy="170" r="9" fill="#8fd18b"/>
+</svg>

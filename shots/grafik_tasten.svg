@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img"><title>Tastenübersicht im Einsatz (Standardbelegung)</title>
+<rect width="1200" height="700" fill="#08141b"/>
+<text x="40" y="52" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="30" fill="#e6ede9" text-anchor="start" font-weight="600">Tasten im Einsatz</text>
+<text x="40" y="82" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a3b6bb" text-anchor="start" font-weight="normal">Standardbelegung. Ändern: Einstellungen oder F1, je Aktion zwei Tasten.</text>
+<rect x="40" y="115" width="550" height="265" rx="8" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="40" y="115" width="550" height="5" fill="#6dc9ce"/>
+<text x="60" y="151" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="21" fill="#e6ede9" text-anchor="start" font-weight="600">Kamera</text>
+<rect x="60" y="173" width="78.39999999999999" height="26" rx="4" fill="#132b35" stroke="#6dc9ce" stroke-width="1.2"/>
+<text x="99.19999999999999" y="191" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">W A S D</text>
+<text x="240" y="191" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">verschieben</text>
+<rect x="60" y="206" width="60.0" height="26" rx="4" fill="#132b35" stroke="#6dc9ce" stroke-width="1.2"/>
+<text x="90.0" y="224" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">Q / E</text>
+<text x="240" y="224" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">drehen</text>
+<rect x="60" y="239" width="78.39999999999999" height="26" rx="4" fill="#132b35" stroke="#6dc9ce" stroke-width="1.2"/>
+<text x="99.19999999999999" y="257" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">Mausrad</text>
+<text x="240" y="257" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Zoom auf den Zeiger</text>
+<rect x="60" y="272" width="124.39999999999999" height="26" rx="4" fill="#132b35" stroke="#6dc9ce" stroke-width="1.2"/>
+<text x="122.19999999999999" y="290" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">Mitte ziehen</text>
+<text x="240" y="290" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">verschieben</text>
+<rect x="60" y="305" width="50.8" height="26" rx="4" fill="#132b35" stroke="#6dc9ce" stroke-width="1.2"/>
+<text x="85.4" y="323" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">Pos1</text>
+<text x="240" y="323" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">zum gewählten Trupp</text>
+<rect x="60" y="338" width="23.2" height="26" rx="4" fill="#132b35" stroke="#6dc9ce" stroke-width="1.2"/>
+<text x="71.6" y="356" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">T</text>
+<text x="240" y="356" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Ordnen: auf gewählte Trupps</text>
+<rect x="610" y="115" width="550" height="265" rx="8" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="610" y="115" width="550" height="5" fill="#6dc9ce"/>
+<text x="630" y="151" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="21" fill="#e6ede9" text-anchor="start" font-weight="600">Auswählen</text>
+<rect x="630" y="173" width="106.0" height="26" rx="4" fill="#132b35" stroke="#6dc9ce" stroke-width="1.2"/>
+<text x="683.0" y="191" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">Linksklick</text>
+<text x="810" y="191" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Person, Trupp, Feld, Schiff</text>
+<rect x="630" y="206" width="124.39999999999999" height="26" rx="4" fill="#132b35" stroke="#6dc9ce" stroke-width="1.2"/>
+<text x="692.2" y="224" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">Links ziehen</text>
+<text x="810" y="224" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Auswahlrahmen</text>
+<rect x="630" y="239" width="115.19999999999999" height="26" rx="4" fill="#132b35" stroke="#6dc9ce" stroke-width="1.2"/>
+<text x="687.6" y="257" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">Doppelklick</text>
+<text x="810" y="257" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">ganzer Trupp</text>
+<rect x="630" y="272" width="124.39999999999999" height="26" rx="4" fill="#132b35" stroke="#6dc9ce" stroke-width="1.2"/>
+<text x="692.2" y="290" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">Strg + Klick</text>
+<text x="810" y="290" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Auswahl erweitern</text>
+<rect x="630" y="305" width="41.599999999999994" height="26" rx="4" fill="#132b35" stroke="#6dc9ce" stroke-width="1.2"/>
+<text x="650.8" y="323" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">Tab</text>
+<text x="810" y="323" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">nächster Trupp</text>
+<rect x="630" y="338" width="41.599999999999994" height="26" rx="4" fill="#132b35" stroke="#6dc9ce" stroke-width="1.2"/>
+<text x="650.8" y="356" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">Esc</text>
+<text x="810" y="356" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Auswahl aufheben / Menü</text>
+<rect x="40" y="400" width="550" height="265" rx="8" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="40" y="400" width="550" height="5" fill="#e8b469"/>
+<text x="60" y="436" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="21" fill="#e6ede9" text-anchor="start" font-weight="600">Befehle</text>
+<rect x="60" y="458" width="115.19999999999999" height="26" rx="4" fill="#132b35" stroke="#e8b469" stroke-width="1.2"/>
+<text x="117.6" y="476" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">Rechtsklick</text>
+<text x="240" y="476" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">bewegen / Befehlsmenü</text>
+<rect x="60" y="491" width="133.6" height="26" rx="4" fill="#132b35" stroke="#e8b469" stroke-width="1.2"/>
+<text x="126.8" y="509" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">Rechts ziehen</text>
+<text x="240" y="509" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Flächenbefehl</text>
+<rect x="60" y="524" width="170.39999999999998" height="26" rx="4" fill="#132b35" stroke="#e8b469" stroke-width="1.2"/>
+<text x="145.2" y="542" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">Umschalt + Rechts</text>
+<text x="240" y="542" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Befehl anhängen</text>
+<rect x="60" y="557" width="78.39999999999999" height="26" rx="4" fill="#132b35" stroke="#e8b469" stroke-width="1.2"/>
+<text x="99.19999999999999" y="575" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">1 2 3 4</text>
+<text x="240" y="575" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Bewegen · Halten · Flanke · Nehmen</text>
+<rect x="60" y="590" width="23.2" height="26" rx="4" fill="#132b35" stroke="#e8b469" stroke-width="1.2"/>
+<text x="71.6" y="608" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">G</text>
+<text x="240" y="608" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Plan ausführen (GO)</text>
+<rect x="60" y="623" width="50.8" height="26" rx="4" fill="#132b35" stroke="#e8b469" stroke-width="1.2"/>
+<text x="85.4" y="641" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">Entf</text>
+<text x="240" y="641" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Befehl löschen</text>
+<rect x="610" y="400" width="550" height="265" rx="8" fill="#0f222b" stroke="#2d4651" stroke-width="1.5"/>
+<rect x="610" y="400" width="550" height="5" fill="#8fd18b"/>
+<text x="630" y="436" font-family="Bahnschrift, 'Segoe UI', Arial, sans-serif" font-size="21" fill="#e6ede9" text-anchor="start" font-weight="600">Anzeige &amp; Spiel</text>
+<rect x="630" y="458" width="96.8" height="26" rx="4" fill="#132b35" stroke="#8fd18b" stroke-width="1.2"/>
+<text x="678.4" y="476" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">P / Pause</text>
+<text x="810" y="476" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">ganze Welt anhalten</text>
+<rect x="630" y="491" width="60.0" height="26" rx="4" fill="#132b35" stroke="#8fd18b" stroke-width="1.2"/>
+<text x="660.0" y="509" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">C / L</text>
+<text x="810" y="509" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Feuersektoren / Sichtlinien</text>
+<rect x="630" y="524" width="23.2" height="26" rx="4" fill="#132b35" stroke="#8fd18b" stroke-width="1.2"/>
+<text x="641.6" y="542" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">H</text>
+<text x="810" y="542" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Hexgitter</text>
+<rect x="630" y="557" width="23.2" height="26" rx="4" fill="#132b35" stroke="#8fd18b" stroke-width="1.2"/>
+<text x="641.6" y="575" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">B</text>
+<text x="810" y="575" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Tür benutzen</text>
+<rect x="630" y="590" width="32.4" height="26" rx="4" fill="#132b35" stroke="#8fd18b" stroke-width="1.2"/>
+<text x="646.2" y="608" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">F5</text>
+<text x="810" y="608" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Schnellspeichern</text>
+<rect x="630" y="623" width="78.39999999999999" height="26" rx="4" fill="#132b35" stroke="#8fd18b" stroke-width="1.2"/>
+<text x="669.2" y="641" font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" fill="#e6ede9" text-anchor="middle" font-weight="normal">F1 · F3</text>
+<text x="810" y="641" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#a3b6bb" text-anchor="start" font-weight="normal">Steuerung · Bildrate</text>
+</svg>
